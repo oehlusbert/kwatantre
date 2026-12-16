@@ -7,7 +7,7 @@
     "build": "esbuild proof.js --bundle --minify --format=iife --global-name=Proof --outfile=proof.bundle.js"
   },
   "keywords": [],
-  "author": "Maximilian Oehlinger",
+  "author": "Maximilian Öhlinger",
   "license": "MIT",
   "dependencies": {
     "@noble/post-quantum": "0.7.1",

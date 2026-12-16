@@ -3,9 +3,9 @@ title: "Kwatantre: a language that asks how you know"
 message: "If you use Kwatantre, please cite it as below."
 type: dataset
 authors:
-  - family-names: Oehlinger
+  - family-names: Öhlinger
     given-names: Maximilian
 date-released: 2026-12-16
-version: 1.0.0
+version: 1.0.1
 license: CC-BY-4.0
 repository-code: "https://github.com/oehlusbert/kwatantre"

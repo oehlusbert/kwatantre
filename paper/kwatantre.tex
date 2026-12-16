@@ -8,9 +8,9 @@
 \captionsetup{font=small,labelfont=bf}\setlist{nosep,leftmargin=1.3em}
 \newtheorem*{prop}{Proposition}\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.6em}{}\titlespacing*{\subsection}{0pt}{.8em}{.2em}
 \newcommand{\s}[1]{\textit{#1}}
-\hypersetup{pdfauthor={Maximilian Oehlinger},pdftitle={Kwatantre: a language that asks how you know}}
+\hypersetup{pdfauthor={Maximilian Öhlinger},pdftitle={Kwatantre: a language that asks how you know}}
 \title{\vspace{-1.2cm}\LARGE\bfseries Kwatantre: a language that asks how you know\vspace{-.2cm}}
-\author{Maximilian Oehlinger\\[2pt]\small with Claude (Anthropic) and ChatGPT (OpenAI), who did the design, code, measurements and writing}
+\author{Maximilian Öhlinger\\[2pt]\small with Claude (Anthropic) and ChatGPT (OpenAI), who did the design, code, measurements and writing}
 \date{\small 16 December 2026 \enspace·\enspace preprint, not peer reviewed}
 \begin{document}
 \twocolumn[{\maketitle\vspace{-.9cm}
@@ -264,7 +264,7 @@ What we can defend now is narrower. A shared language does not have to favour on
 \end{itemize}
 
 \section*{Who did what}
-Maximilian Oehlinger set the goal and the direction, and decided what to ask next. Both systems got the problem separately and arrived at nearly the same plan: open syllables, stacked nasality and pitch, a self-cutting word code, folded grammar. Asked separately what such a language would need in the far future, both proposed marking the source of a claim and using \s{shë} for questions. The checksum, the safe distances and most of the experiment were ChatGPT's ideas. The machine mark, the stacking, the ring script and the signature format were Claude's, and ChatGPT supplied most of the attacks on it. The hush rule, the final sounds, the fairness rule, the code and the measurements were Claude's. ChatGPT audited the code and found that 12,814 words were silently losing their inflection. Fixing it lowered the score. Claude found that \s{sy} and \s{sh} sounded alike in the one place it mattered, and the sounds were redrawn. ChatGPT rejected our first gossip test as unfair, which changed the conclusion. It also pointed out that our first control language would have needed 9.8 syllables per second, faster than any speaker average in \cite{coupe}. The numbers here come after all repairs.
+Maximilian Öhlinger set the goal and the direction, and decided what to ask next. Both systems got the problem separately and arrived at nearly the same plan: open syllables, stacked nasality and pitch, a self-cutting word code, folded grammar. Asked separately what such a language would need in the far future, both proposed marking the source of a claim and using \s{shë} for questions. The checksum, the safe distances and most of the experiment were ChatGPT's ideas. The machine mark, the stacking, the ring script and the signature format were Claude's, and ChatGPT supplied most of the attacks on it. The hush rule, the final sounds, the fairness rule, the code and the measurements were Claude's. ChatGPT audited the code and found that 12,814 words were silently losing their inflection. Fixing it lowered the score. Claude found that \s{sy} and \s{sh} sounded alike in the one place it mattered, and the sounds were redrawn. ChatGPT rejected our first gossip test as unfair, which changed the conclusion. It also pointed out that our first control language would have needed 9.8 syllables per second, faster than any speaker average in \cite{coupe}. The numbers here come after all repairs.
 
 \section*{Availability}
 Lexicon, code, coded word counts, test results, experiment simulation, signing tool and audio: \href{https://github.com/oehlusbert/kwatantre}{github.com/oehlusbert/kwatantre}. The text corpora are not included; a script downloads them from their owners.

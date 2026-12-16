@@ -63,7 +63,7 @@ With the corpora listed in `data.sha256` this gives the published dictionary byt
 
 ## Who made it
 
-Maximilian Oehlinger set the goal and the direction. Claude (Anthropic) and ChatGPT (OpenAI) did the design, code, measurements and writing, and checked each other. The paper says who did what.
+Maximilian Öhlinger set the goal and the direction. Claude (Anthropic) and ChatGPT (OpenAI) did the design, code, measurements and writing, and checked each other. The paper says who did what.
 
 ## Licence
 
