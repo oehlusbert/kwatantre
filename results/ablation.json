@@ -1,0 +1,26 @@
+{
+ "English-style grammar, same sounds": [
+  7.838,
+  0.913
+ ],
+ "+ articles dropped": [
+  7.936,
+  0.873
+ ],
+ "+ inflection stacked into pitch and nasality": [
+  7.966,
+  0.815
+ ],
+ "+ present \"be\", \"do\" and \"that\" dropped = Kwatantre": [
+  8.047,
+  0.784
+ ],
+ "5 vowels": [
+  7.889,
+  0.8
+ ],
+ "no clusters": [
+  7.823,
+  0.807
+ ]
+}

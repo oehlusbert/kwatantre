@@ -1,0 +1,9 @@
+ML H(syllable | previous syllable), bits per syllable
+Null context at word start, no end marker, weighted by token count
+Kwatantre: 8.0490868902 bits, 9,126,827 syllables
+English: 6.9778979754 bits, 11,640,992 syllables
+Kwatantre / English syllable ratio: 0.7840248494
+Distinct Kwatantre syllables: 1177
+Kwatantre words violating the hush rule: 0
+Duplicate Kwatantre lines by word: 0
+Uniquely decodable from syllables: yes

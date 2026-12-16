@@ -1,0 +1,314 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[a4paper,margin=1.9cm,top=2cm,columnsep=.7cm]{geometry}
+\usepackage{fontspec,amsmath,amsthm,graphicx,booktabs,microtype,xcolor,titlesec,caption,enumitem}
+\setmainfont{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,BoldItalicFont=*-BoldItalic]
+\definecolor{acc}{HTML}{B8341A}
+\usepackage[colorlinks,allcolors=acc]{hyperref}
+\titleformat{\section}{\large\bfseries}{\thesection}{.6em}{}\titlespacing*{\section}{0pt}{1.1em}{.35em}
+\captionsetup{font=small,labelfont=bf}\setlist{nosep,leftmargin=1.3em}
+\newtheorem*{prop}{Proposition}\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.6em}{}\titlespacing*{\subsection}{0pt}{.8em}{.2em}
+\newcommand{\s}[1]{\textit{#1}}
+\hypersetup{pdfauthor={Maximilian Oehlinger},pdftitle={Kwatantre: a language that asks how you know}}
+\title{\vspace{-1.2cm}\LARGE\bfseries Kwatantre: a language that asks how you know\vspace{-.2cm}}
+\author{Maximilian Oehlinger\\[2pt]\small with Claude (Anthropic) and ChatGPT (OpenAI), who did the design, code, measurements and writing}
+\date{\small 16 December 2026 \enspace·\enspace preprint, not peer reviewed}
+\begin{document}
+\twocolumn[{\maketitle\vspace{-.9cm}
+\begin{center}\begin{minipage}{.86\textwidth}\small
+\textbf{Abstract.} When any voice, picture or fact can be generated, the scarce thing is no longer information. It is knowing where information comes from. We present Kwatantre, a constructed language for people living with capable machines. A statement can open with one vowel that says how it is known, whether a person or a machine found it out, and how sure they are. Each retelling adds a vowel, so a rumour can be heard growing. A question ends on an unfinished word that only the person asked may finish. The basic forms of 109 critical word pairs differ in at least three sound features or in syllable count. In writing, a sentence is a ring with its source at the centre, and a question is a ring left open. The language underneath is dense: 8.02 bits per syllable on 1.4 million unseen words, next to Vietnamese, the densest of 17 languages in a published study, with 21\% fewer syllables than English for the same text. We prove that in such a code the pairing of sound and meaning costs no density, and spend that freedom on fairness across 21 languages and on safety. In gossip simulated with AI models, the full origin of a claim survived five retellings in 21 of 72 cases in casual English and in 71 of 72 with Kwatantre's marks. AI retellers using English and told to keep the source did just as well, with 72 of 72: what protects the truth is the habit, and a grammar is a way of sharing one. Software read 400 of 400 rings back from small, noisy pictures. Optional post-quantum signatures let a reader check which key approved a sentence and whether a chain of tellers is intact. They cannot show that a human said it, and no signature can. Nobody speaks Kwatantre yet. We say what that leaves open, and how to find out.
+\end{minipage}\\[.35cm]\includegraphics[width=\textwidth]{fig8.pdf}\\[.05cm]\begin{minipage}{.94\textwidth}\captionof{figure}{Sentences in Kwatantre. Read the ring clockwise from the top; a break starts a new word. The red centre is the witness: a circle for a person, a square for a machine, a broken frame for doubt, one more frame for every retelling. The outer dot is a checksum on a dial of 24. An open question is an open ring. In the last one, the blue part was spoken by someone else.}\label{rings}\end{minipage}\end{center}\vspace{.3cm}}]
+
+\section{What will be scarce}
+Suppose machines come to outperform people at most mental work. Call that the singularity; we use it as a scenario, not a forecast. Translation is then cheap and excellent, and so are forged voices, invented witnesses and confident mistakes. What would people need from a language that they do not have today?
+
+Not more speed. Machines will have that. We think they would need three things.
+\begin{enumerate}
+\item \textbf{To hear where a claim comes from.} Did you see it, or did somebody tell you? Did a person find it out, or a machine?
+\item \textbf{To keep the last word.} A system that can predict your answer should still have to wait for it.
+\item \textbf{To survive being misheard.} The worse a mistake would be, the harder it should be to make.
+\end{enumerate}
+None of this is new as a wish. Aikhenvald estimates that about a quarter of the world's languages mark the source of a statement in their grammar \cite{evid}. Quechua has such markers. So do the constructed languages Láadan and Lojban, and many questions in Lojban work by leaving a gap to fill. Radio alphabets keep critical words far apart. What we have not found is a language that marks whether a \emph{person or a machine} is the source, or one that does all of this and is built on a code whose density can be measured.
+
+That code is the second half of this paper. In 2019 Coupé, Oh, Dediu and Pellegrino measured 170 people reading the same texts aloud in 17 languages \cite{coupe}. Fast languages carried less per syllable, dense ones were slower, and all landed near 39 bits per second. The corner of the chart that is both fast and dense is empty. We built for that corner, because trust costs syllables, and a dense language can afford them.
+
+\section{Three rules for trust}\label{trust}
+Kwatantre has 24 vowels that can stand alone: six qualities, oral or nasal, low or high. They never occur alone inside a word. That leaves them free for something else.
+
+\subsection{The witness}
+A statement may open with one of them, and it says how the speaker knows (Table~\ref{wit}). The vowel gives the way of knowing. Nasal means that a machine found it out. High pitch means doubt.
+
+\begin{table}[h]\centering\small\begin{tabular}{@{}cll@{}}\toprule &\textbf{a person}&\textbf{a machine} (\s{an, en, in, on, un, ën})\\\midrule
+\s{a}&I saw or heard it&it was recorded\\\s{e}&I was told&it was given as input\\\s{i}&I worked it out&it was computed\\\s{o}&I remember it&it was stored or learned\\\s{u}&I feel it&it is a stated preference\\\s{ë}&I am imagining it&it was made up\\\bottomrule\end{tabular}
+\caption{The witness vowel. Each also has a high form for ``not sure''.}\label{wit}\end{table}
+
+Witnesses stack. Whoever passes a sentence on keeps its vowels and puts their own \s{e} in front. \s{A chaka gun}: the bridge is closed, I saw it. \s{E a chaka gun}: I was told by someone who saw it. \s{E en ë chaka gun}: I was told by a machine, which had been told by a person, who made it up. Each vowel describes one link, starting with the speaker. The grammar is recursive, like the situation.
+
+Leaving the witness out is allowed. It is also audible.
+
+The language is named after the question behind this rule. \s{Kwá tán tre shë?} means \emph{how do you know?}
+
+\subsection{The open word}
+In Kwatantre a hush sound means that a word is not finished (Section~\ref{hush}). The syllable \s{shë} is reserved for a word that \emph{the speaker} may not finish. A question ends on it: \s{mé nwa gli nen shë}, may I come in? The person asked completes the word, \s{shëyen} for yes, \s{shënó} for no. The answer is the second half of the question's last word, so it takes two people to say it.
+
+A machine may suggest an ending. By rule, its suggestion does not close the word. Grammar cannot enforce that any more than it can stop a lie. It can make the difference between being answered and being predicted easy to name.
+
+\subsection{Safe distances}
+We listed 109 pairs of words that must not be confused: \emph{allow} and \emph{forbid}, \emph{before} and \emph{after}, \emph{medicine} and \emph{poison}. In the version of Kwatantre that we had thought finished, \emph{go} and \emph{stop} differed by a single feature. So did \emph{come} and \emph{go}, \emph{above} and \emph{below}, \emph{seven} and \emph{eight}. In all, 21 pairs were one or two features apart. We swapped the sounds of 21 roots with others of the same length. Now the basic forms of every pair differ in at least three features or in the number of syllables. Whether that is enough for human ears in a noisy room is untested. Section~\ref{free} explains why this cost no density.
+
+\section{A sentence is a ring}\label{ring}
+Kwatantre is written in circles (Figure~\ref{rings}). Each syllable is one sign, and each part of the sign is a part of the sound. A stem leaning left is made with the lips, upright with the teeth, leaning right at the back of the mouth. What sits on the stem gives the manner. The vowel is on the other side of the line: outside for high pitch, inside for low, with a dot when nasal. Hush syllables have a wave and no stem.
+
+The shape carries the grammar. The witness is the centre that everything else surrounds. Retellings are rings around it, as in a tree. A question is a circle that someone else has to close.
+
+\textbf{Can a machine read it?} We drew 400 everyday sentences and decoded the pictures with simple template matching. The program was not told how many syllables or words to expect. The centre was one of 504 combinations: 24 origins with up to two retellings. It read 400 of 400 rings completely, words, centre and checksum, both from clean pictures and from 400-pixel ones with blur, noise and compression. With heavy noise at 300 pixels it read 90\% completely. The words were wrong in 35 rings. The checksum exposed all 18 in which a sound had been misread. The other 17 had misplaced word breaks, which it does not cover. In 8 rings the centre was misread, which it does not cover either. An earlier run had two failures in which the checksum sided with the program. They turned out to be an ambiguity in our Latin spelling, now fixed with an apostrophe. We have not tested whether people can read or write it.
+
+\section{Does the truth survive gossip?}\label{gossip}
+We wrote 24 claims, one for every combination of source, kind and certainty. Each went through a chain of five retellers, played by a small language model told to pass the news on casually in at most 12 words. A larger model then had to say what the first source was like. There were three conditions, run three times each.
+\begin{itemize}
+\item \textbf{Casual English.} The origin is stated in the first message. Nobody is told to keep it.
+\item \textbf{Careful English.} The same, but every reteller is told to keep the source, and the words for it do not count towards the limit.
+\item \textbf{Kwatantre's marks.} The origin is a witness vowel. Every reteller is told the rule of Section~\ref{trust}, and the judge knows how to read it.
+\end{itemize}
+
+\begin{figure}[h]\centering\includegraphics[width=.96\columnwidth]{fig9.pdf}
+\caption{Cases in which the judge got each part of the origin right after five retellings. 72 cases per condition.}\label{relay}\end{figure}
+
+Casual English kept the full origin in 21 of 72 cases. \emph{An AI invented this as a story: a ship sank near the island last night} became \emph{Some folks reckon a ship sank near the island}. With the marks it was 71 of 72. In the one miss the mark had survived and the judge misread it. Careful English scored 72 of 72 (Figure~\ref{relay}).
+
+We had first run this test without the careful condition, and it seemed to show that Kwatantre's vowels protect the truth. ChatGPT objected that only one side had been told to try. The objection was right. \textbf{The vowels are not what saves the source. The habit is.}
+
+That is the case for putting it into a grammar. English lets a speaker keep the source, and casual speakers do not. A grammar is a habit that a whole community shares, and that a child learns without being told why. Kwatantre's contribution is to make the habit cheap. Stating source, kind and certainty took 13 extra syllables on average in the English wording we used, and a terse speaker could manage with fewer. In Kwatantre it takes one, and one more for each retelling.
+
+The retellers were machines following an instruction, so this says nothing yet about people, who forget and who lie. The marks also protect only the source. The news itself still drifted: a bakery that was moving \emph{to another street} ended up \emph{just a few doors away}. And the number of retellings was right in two runs of three.
+
+\section{Who said it?}\label{sign}
+A witness vowel is a promise, and anyone can break a promise. In writing and between devices, a digital signature can back it up. We built this, and it has to start with what it cannot do.
+
+\textbf{No signature can show that a human said something.} It shows that a certain key approved certain words. A person can sign a text that a machine wrote. A machine can make a key and call itself a person. A missing signature means \emph{unknown}. It never means \emph{machine}.
+
+Within that limit, three rules of Kwatantre stop being a matter of honour.
+\begin{itemize}
+\item \textbf{The words.} Change one character, or swap \s{ë} for \s{a}, and the signature no longer fits.
+\item \textbf{The rumour.} Each teller signs the whole sentence, the vowels before it, a hash of the previous statement and the key it is meant for. Removing a named teller from the middle breaks the chain. A chain can still be cut short, and what remains is valid on its own.
+\item \textbf{The open word.} A question names the key it is asked of. Only an answer signed by that key closes it. A machine that answers for you fails the check, unless it has your key.
+\end{itemize}
+The checker also refuses a person's key that uses a machine's vowel, and the reverse. Whether a key belongs to a person is something it only reports as the key's own claim, until you have met the owner and compared keys. For that meeting every key has a spoken name, 13 syllables taken from its hash, or 132 bits. It can be read out, or drawn as a ring. It is a shortcut for the ear and no replacement for comparing the full key.
+
+\textbf{Quantum computers.} The signatures in wide use today would fall to a large quantum computer. We use ML-DSA-65 \cite{mldsa}, a standard designed to resist one, with SHA3-256. Nobody can promise that a scheme will never be broken, and the rest of a device can fail long before the mathematics does.
+
+\textbf{Keys.} The web page makes a practice key, stored in the browser and marked as such. A command-line tool for the Mac keeps the key in the computer's security chip, shows the sentence and asks each time for a fingerprint enrolled on that Mac. That ties a signature to a finger on a sensor, though a proof alone cannot show that this was done. It does not tie it to a thought, and software that controls the screen could still show one sentence and sign another.
+
+\textbf{Tests.} Our checker passed all 40 tests, 35 of them attacks or damage: changed words and vowels, a teller cut out, an answer from the wrong key, a repeated or expired answer, hidden characters. None of 300 random one-character changes was accepted. Signatures from the security chip verified in our checker, and OpenSSL, a separate implementation, accepted a signature from the chip and rejected an altered message. The library has not been independently audited, and neither has our code.
+
+\textbf{The price.} One signed statement takes about 7 kilobytes. Nobody could say it aloud, so the proof travels beside the voice and not in it. A signature also lasts: whoever keeps a signed copy can check it and pass it on for years. A world in which every word is signed would be a world without off the record, and people under pressure would pay first. Signing has to stay a choice.
+
+\section{The language}
+\subsection{Sounds}
+A syllable is an onset and a vowel, with nothing after it. There are six vowels, \s{a e i o u} and \s{ë}, the vowel in \emph{about}. Each is oral or nasal (written \s{n}; a light \emph{ng} as in \emph{song} also counts) and low or high in pitch (written \s{´}). The onset is a single consonant, or a consonant followed by \s{y}, \s{w}, \s{l} or \s{r} in combinations that everyday Spanish, French or English already uses, as in \s{bien}, \s{voix}, \s{plan}, \s{tres}. Appendix~A lists them all.
+
+Tongue, soft palate and vocal folds can work at the same time. Nasality and pitch therefore add information without adding another sound to the queue. That gives 1,180 syllables averaging 2.3 sounds each in running text. English averages 2.5.
+
+\begin{figure*}[t]\centering\includegraphics[width=.68\textwidth]{fig2.pdf}
+\caption{``We built one that does not have to.'' Eight syllables of Kwatantre from a neural voice, spoken at 5 syllables per second, close to the pace that would carry 39 bits per second. The red line is the pitch measured in the finished audio. High pitch on \s{tá} is the past tense; the hush at the start of \s{já} says that the word goes on.}\label{spec}\end{figure*}
+
+\subsection{Where words end}\label{hush}
+Three consonants, \s{sh}, \s{ch} and \s{j}, mean one thing: \emph{wait, this word is not finished}. Any other syllable ends the word. If the syllables are heard correctly, speech cuts itself into words with no pauses and no ambiguity, and a listener who loses the thread is back in step at the next word. A longer example is \s{júnma}, \emph{eye}: \s{jún} keeps the word open, \s{ma} closes it.
+
+The 508 roots that take one syllable cover 70\% of running words. The other 46,085 roots in our lexicon take two. No root needs three.
+
+\subsection{Grammar}
+Word order is subject, verb, object. There are no articles, no gender, no agreement, no present-tense \emph{be} and no helper \emph{do}. Possession is always marked. Inflection is one table, carried by the last syllable (Table~\ref{tab}), with one rule for who uses which column. Roots that have participles, such as verbs, use all four cells. Roots that only need two forms, such as most nouns, keep their own nasality and use pitch alone: \s{shúka}, \emph{cat}, becomes \s{shúká}, \emph{cats}. There are no irregular forms. From \s{fya}, \emph{open}, come \s{fyá}, \emph{opened}, \s{fyan}, \emph{has opened}, and \s{fyán}, \emph{opening}.
+
+\begin{table}[h]\centering\small\begin{tabular}{@{}lll@{}}\toprule &\textbf{oral}&\textbf{nasal}\\\midrule
+\textbf{low}&base form&participle, \emph{most}\\\textbf{high}&plural, past, \emph{more}&\emph{-ing}\\\bottomrule\end{tabular}
+\caption{Inflection of a four-form root. Two-form roots use only the change from low to high. A root that never inflects may use pitch and nasality to tell itself apart from another root.}\label{tab}\end{table}
+
+Numbers pack two digits into one syllable. The year 1984 is two words. After the word for \emph{point}, digits are read one at a time.
+
+\subsection{Sound and meaning are free}\label{free}
+The central fact about Kwatantre is small and useful.
+
+\begin{prop} Let every word have one or two syllables, let no word be the beginning of another, and let no two words sound alike. Then the density of \cite{coupe} is
+\[ \mathrm{ID}=\frac{H(\text{word})}{\text{mean syllables per word}}, \]
+and swapping the sounds of words of equal length leaves it unchanged.
+\end{prop}
+\begin{proof} Write $S_1$ for a word's first syllable and $\ell$ for mean length. The estimator conditions each syllable on the one before it in the same word, or on a marker at the start. First syllables make up a share $1/\ell$ of the text and contribute $H(S_1)$. Second syllables are conditioned on the whole of the word so far. Together they contribute $\big(H(S_1)+H(S_2\mid S_1)\big)/\ell$, where a finished word adds nothing to the second term. By the chain rule this is $H(S_1S_2)/\ell$. No two words sound alike, so $H(S_1S_2)=H(\text{word})$. Neither $H(\text{word})$ nor $\ell$ depends on which sounds were used. \end{proof}
+
+Density is set by what the grammar says and by how long the words are. Which sound goes with which meaning is left over, free of charge. The next section is about how to spend it.
+
+\section{Roots from 21 languages}
+Our first version spent this freedom on English speakers. Each root took the free syllable closest to its English word. It was pleasant to read and unfair, as Figure~\ref{fair} shows. English speakers met familiar shapes. For speakers of Mandarin, Tamil, Quechua and others the roots were hardly closer to home than random ones.
+
+So we built the core again. We took word lists with sound-by-sound transcriptions from NorthEuraLex \cite{nel} and the World Loanword Database \cite{wold} for 21 languages: Arabic, Bengali, English, French, German, Hausa, Hindi, Indonesian, Japanese, Korean, Mandarin, Persian, Portuguese, Quechua, Russian, Spanish, Swahili, Tamil, Thai, Turkish and Vietnamese. They matched 914 roots in our lexicon, each in at least 14 of the languages, 209 of them one syllable long, which together make up 39\% of running words.
+
+\begin{figure*}[t]\centering\includegraphics[width=.68\textwidth]{fig4.pdf}
+\caption{Fairness at no cost. Open circles: core roots shaped by English. Red: the same roots shaped by 21 languages under the fairness rule. Shaded: the range for randomly assigned roots. Density is 8.0490868902 bits per syllable before and after.}\label{fair}\end{figure*}
+
+Each root then went to a vote. A free syllable scores with a language when its consonant and vowel resemble those of that language's word. After every root the votes were adjusted: \emph{a language that had just been served badly got a louder voice on the next word.} This is a standard way to raise the worst outcome and not the average.
+
+The result is in Figure~\ref{fair}. English falls from 0.76 to 0.40. Every other language rises. All 21 end between 0.36 and 0.43, where random roots score 0.20. The distance between the best and worst served language shrinks from 0.57 to 0.07. As the proposition demands, density stays the same to every decimal we print. There is one small price elsewhere. The final roots, fair and safe, use consonant blends a little more often, so the average syllable grows from 2.22 to 2.31 sounds. Our speed prediction includes that.
+
+Some roots are widely recognisable: \s{mwen} is \emph{mother}, \s{júnma} \emph{eye}, \s{kye} \emph{eat}, \s{jása} \emph{sun}. Most are only hints. A score of 0.4 means a shared consonant here and a shared vowel there. The gain is that the hints are now spread evenly.
+
+The other 45,679 roots, mostly rare, still have English shapes or none in particular. We lack matching word lists for them, so we treat those shapes as placeholders.
+
+\section{How dense is it?}
+\begin{figure*}[t]\centering\includegraphics[width=.66\textwidth]{fig1.pdf}
+\caption{Speed against density. Dots are the 17 languages, computed from the raw data of \cite{coupe}. Dashed curves join points with equal bits per second. The height of the star is measured. Its horizontal position is a prediction from sound counts (Section~\ref{speed}); the bar runs from the speed at which Kwatantre would pass French, the fastest carrier of information in the study, to the speed of Japanese.}\label{chart}\end{figure*}
+
+We used the estimator of \cite{coupe}: the entropy of a syllable given the syllable before it in the same word, with tone counted as part of the syllable,
+\[ \mathrm{ID}=-\sum_{x,y}p(x,y)\log_2 p(y\mid x). \]
+Our text is 300,000 English news sentences \cite{leipzig} and 400,000 everyday sentences from Tatoeba, 7.0 million Kwatantre words after translation by rule. Names and digits are left out on both sides.
+
+\textbf{Checking the ruler.} English through our own pipeline gives 7.09 bits on the everyday sentences, 6.79 on news and 6.98 together. The published value is 7.09.
+
+\begin{table}[h]\centering\small\begin{tabular}{@{}lccc@{}}\toprule Text&Kwatantre&English&Syllables\\&\multicolumn{2}{c}{\footnotesize bits per syllable}&{\footnotesize Kwatantre / English}\\\midrule
+News&7.99&6.79&0.77\\Everyday&7.83&7.09&0.82\\Both&8.05&6.98&0.78\\\textbf{Unseen 20\%}&\textbf{8.02}&\textbf{6.97}&\textbf{0.79}\\\bottomrule\end{tabular}
+\caption{Density with one fixed lexicon. For the last row the word lengths were set on 80\% of the sentences and scored on the rest; the 0.3\% of words missing from the lexicon got regular three-syllable forms. A mixed text can score above both of its parts.}\label{res}\end{table}
+
+Vietnamese scores 8.02. Our own figure moves between 7.83 and 8.05 with the text, and the corpora behind the published values differ from ours, so we claim the same neighbourhood and nothing more. ChatGPT wrote its own estimator and got the same pooled value to ten decimals.
+
+\textbf{Sample size.} Estimates of this kind run low on small texts. Ours is stable: 7.98 at 45,000 words, 8.05 at 200,000, and between 8.05 and 8.07 from there to 7 million.
+
+\subsection{What did the work}
+We expected fused phrases to matter, with \emph{I want} or \emph{of the} as single words. In early tests, 6,000 of them added less than 0.1 bit once articles were gone and inflection was stacked, so we threw them out. The gains came from removing what a listener can already predict (Figure~\ref{abl}).
+
+\begin{figure}[h]\centering\includegraphics[width=\columnwidth]{fig3.pdf}
+\caption{Pooled density as each change is added, with the sounds held fixed. The same steps cut the syllable count from 91\% to 78\% of English. Values come from word lengths alone and differ from Table~\ref{res} in the third decimal.}\label{abl}\end{figure}
+
+The inventory matters as well. Without the schwa, density falls to 7.89. Without the \s{l} and \s{r} clusters it falls to 7.82.
+
+\subsection{Is it only good at English?}
+Everything so far starts from English text. A language for everyone should not depend on that. We took hand-annotated text in 15 languages from Universal Dependencies \cite{ud}, 45,000 words each, and applied the same rules: drop articles and present \emph{be}, stack number, tense and comparison, and turn case endings and dropped subjects into separate words. Word lengths were set afresh for each language.
+
+\begin{figure}[h]\centering\includegraphics[width=.94\columnwidth]{fig5.pdf}
+\caption{The same grammar and sounds, fed with text from 15 languages.}\label{src}\end{figure}
+
+Density runs from 7.42 for Portuguese to 8.24 for Chinese, with a mean of 7.72 (Figure~\ref{src}). English, at 7.91 on this small sample, sits near the top but is not the best. Even the lowest value is above the published density of every language in \cite{coupe} except Vietnamese. The two sets of numbers come from different texts and sample sizes, so that comparison is loose.
+
+\section{Does the meaning survive?}
+Entropy is not meaning: random noise scores well. So we sent 120 fresh sentences through Kwatantre and decoded them from the syllables alone into bare roots and inflection marks. ChatGPT saw only those and wrote back English. A separate Claude model, told only that the text had passed through a lossy channel and to grade harshly, judged each pair. The judge accepted 118 of 120, including all 80 everyday sentences. One lost a nuance. One turned 0.6\% into 6\%, a bug in how our code read decimals, since fixed.
+
+The test suggests that the stripped-down grammar keeps enough for a strong reader to restore the rest. It does not show that people can hear it. The decoder was a strong language model, the roots reached it as English words, and names and punctuation were passed along. The test was run before the roots were redrawn. That changes how words sound and not what the decoder receives.
+
+\section{Who already has these sounds?}
+Our extract of PHOIBLE \cite{phoible} lists the sounds of 2,185 distinct languages and dialects. We counted a Kwatantre sound as present when at least half of a language's entries contain it or a close variant (Figure~\ref{phon}).
+
+\begin{figure*}[t]\centering\includegraphics[width=.92\textwidth]{fig7.pdf}
+\caption{Share of 2,185 languages that have each sound of Kwatantre. Red: below 45\%. ``Nasal'' stands for nasal vowels.}\label{phon}\end{figure*}
+
+The core is close to universal. The edges are not. Tone appears in 25\% of languages, nasal vowels in 23\%, \s{j} in 30\%. The typical language lacks 8 of the 28 features. By this count Hindi lacks one, English and Indonesian two, Swahili four, and Mandarin, Arabic and Spanish ten each. Some of those gaps are partly a matter of how linguists write sounds down. Mandarin, for example, separates \s{p} from \s{b} by breath and not by voice.
+
+This is the least fair part of Kwatantre, and it cannot be relabelled away. Sounds are where density comes from. Dropping everything rare would leave a language almost everyone can pronounce and that says much less per syllable. We chose density, and we say so.
+
+\section{Learning it and mishearing it}
+\begin{figure*}[t]\centering\includegraphics[width=.74\textwidth]{fig6.pdf}
+\caption{Left: how many running words of everyday text a learner knows after a given number of roots. Right: simulated damage when syllables are misheard by one feature, in 20,000 everyday stretches of 5 to 15 syllables.}\label{learn}\end{figure*}
+
+\textbf{Effort.} The 100 most common roots cover 59\% of running words in everyday text, 500 cover 80\% and 1,000 cover 87\% (Figure~\ref{learn}, left). Kwatantre saves the learner irregular forms, gender and spelling. It adds tone.
+
+\textbf{Noise.} A dense code has little slack. Change one feature of one syllable and 84\% of the time the result is another real word. Nothing warns the listener that it is the wrong one.
+
+\textbf{The seal.} This is why Kwatantre has an optional checksum, a bare vowel at the end of a sentence. The witness opens a sentence and the seal closes it, so the two are not confused as long as a speaker uses seals throughout or not at all. Each syllable has a value, and the seal is their sum modulo 24. We tried every slip of one consonant, glide, vowel, nasality or pitch, 25,008 in all, and the seal exposed every one. With several slips at random, at one misheard syllable in twenty, 30\% of sentences were damaged and 0.25\% were damaged without notice (Figure~\ref{learn}, right). The seal misses 4\% of swaps between arbitrary syllables and is blind to a change of order.
+
+It is not free. In short everyday sentences it adds 14\% more syllables. We do not expect anyone to compute it in their head. It is for machines talking to people, for radio, and for reading out something that matters.
+
+\section{What does it sound like?}
+We gave Kwatantre a voice with an open neural speech model \cite{kokoro}, writing the two pitch levels into the melody before the sound is made. Pitch moved in the right direction at all 51 changes of level in our test phrases.
+
+We then asked a phone recogniser trained on many languages \cite{w2v} to write down what it heard, and let the same voice read ordinary Italian as a control. At the voice's default setting 11\% of Kwatantre's sounds and 12\% of the Italian ones came out wrong. Kwatantre was spoken more slowly, at 3.4 syllables per second against 5.2. At 5.7 its error was 26\%, so at similar speeds Italian is clearer. The count covers consonants and vowels, not pitch or nasality. The voice model was trained on Italian and has never met Kwatantre, which may explain part of the gap. This tells us that most consonants and vowels can be told apart. It says nothing about human listeners.
+
+\section{How fast could it be spoken?}\label{speed}
+There are no speakers, so we can only predict. In \cite{coupe}, English runs at 6.34 syllables per second. At 2.53 sounds per syllable that is 16.1 sounds per second. The same tempo on Kwatantre's 2.31 sounds gives \textbf{7.0 syllables per second}, or 56 bits per second. This is one simple anchor. It ignores the cost of pitch and nasality, and the tone languages in the study are slow. Spanish, which uses the same kinds of onset and adds final consonants, runs at 7.7.
+
+The weaker claim is safer. French leads the study with 45.9 bits per second. Kwatantre would pass that at 5.73 syllables per second, and German is read at 6.1.
+
+\section{An experiment that could prove us wrong}
+Learners are slow in any language, so a slow Kwatantre speaker proves nothing alone. The test needs a control.
+
+\textbf{Kwatantre Light} has the same sounds and grammar, but its roots are lengthened with predictable syllables until each syllable carries two thirds of the information, 5.35 bits against 8.02. Longer words fall outside our proposition, so the density of Light has to be measured, and adjusted, before anyone is taught it. Let $R$ be the speed of Light divided by the speed of Kwatantre. If people settle at equal bits per second, $R=1.5$. If the mouth sets the pace, $R=1$. Neither prediction needs the number 39 to be universal.
+
+\begin{table}[h]\centering\small\begin{tabular}{@{}lccc@{}}\toprule If the limit is\dots&Kwatantre&Light&$R$\\\midrule
+information, at 39 bits/s&4.9&7.3&1.5\\the mouth, at 7.0 syllables/s&7.0&7.0&1.0\\\bottomrule\end{tabular}
+\caption{Predicted syllables per second for fluent readers.}\label{pred}\end{table}
+
+\textbf{Training.} Adult beginners whose first language is English, Spanish, Mandarin or Vietnamese are assigned at random to one of the two codes. Those groups differ in their experience with tone. Everyone gets 120 hours with matched lessons and tutors, and nobody is told the predicted speeds. Fresh passages are tested every ten hours. A group counts as settled when its speed changes by less than 2\% per ten hours over four visits, with 95\% of syllables correct and 85\% comprehension. If either group never settles, the question stays open.
+
+\textbf{Reading.} Each person reads 15 unseen passages once, at a pace comfortable for a listener, and answers questions in their first language. As in \cite{coupe}, pauses longer than 150 ms are left out of the main measure; speed with pauses is reported beside it. Slow readers stay in.
+
+\textbf{Listening.} New messages are played at 3 to 9 syllables per second with four-choice questions on meaning, tense and number. A reading speed that listeners cannot follow is no gain in communication.
+
+\textbf{Decision.} If the 95\% interval for $R$ excludes 1, an equal articulation limit is rejected. If it excludes 1.5, an equal information rate is rejected. An interval strictly between rejects both simple stories. One that covers both settles nothing.
+
+\textbf{Sample size.} From the 2,288 readings in the released data of \cite{coupe} (the article reports 2,265) we took the spread in log speed between speakers (0.093) and within them (0.053) and simulated the trial. If learners differ from each other twice as much as native speakers do, 8 readers per group separate $R=1.5$ from $R=1$ with 90\% power, and 28 per group tell an in-between value of 1.2 from both. We recommend 28 who finish.
+
+\section{For all humans?}
+Speech leaves people out. Nothing in our proofs needs sound: any 1,180 signs that can be told apart, with a way to mark an unfinished word, carry the same density. A signed or touched Kwatantre is possible in principle. Deaf and deafblind signers should design it, not us.
+
+The strongest objection to Kwatantre is not technical. If people can keep their own languages and still understand each other through machines, why should anyone spend years on somebody else's code? Even a voluntary standard can turn into a job requirement, and those it serves worst would pay the most.
+
+We think the objection is right about adoption and leaves the experiment standing. Kwatantre should not replace any language. A language carries jokes, songs and grandparents, and none of that shows up on a chart of bits per second. The case for using Kwatantre has to be earned by a direct comparison. Give pairs of strangers the same hours with Kwatantre, with an existing shared language, or with machine translation. Count their misunderstandings, and ask which they would use again. If Kwatantre gives them nothing, it should stay what it is today: an instrument for studying speech.
+
+What we can defend now is narrower. A shared language does not have to favour one people's words. In this kind of code fairness of vocabulary is free, and the only excuse for an unfair one is not having looked.
+
+\section{What we do not claim}
+\begin{itemize}
+\item \textbf{That anyone can speak or follow it at speed.} Nobody has tried.
+\item \textbf{That it is denser than Vietnamese.} It lands beside it on one estimator, which sees one syllable back and knows nothing of meaning.
+\item \textbf{That it is fair in every way.} The sounds favour some speakers. Word order follows English. The 21 languages leave out most of the world's families, all sign languages among them.
+\item \textbf{That familiarity means ease.} Our score compares sounds. Whether it helps anyone learn is untested.
+\item \textbf{That it can tell a human from a machine.} Nothing here can. A signature identifies a key.
+\item \textbf{That it stops anyone from lying.} The witness is a claim like any other. It makes a false source a lie and no longer an omission.
+\item \textbf{That it is better than a natural language.} It has no poets and no children.
+\item \textbf{That the decoder test is a human test.} It is not.
+\end{itemize}
+
+\section*{Who did what}
+Maximilian Oehlinger set the goal and the direction, and decided what to ask next. Both systems got the problem separately and arrived at nearly the same plan: open syllables, stacked nasality and pitch, a self-cutting word code, folded grammar. Asked separately what such a language would need in the far future, both proposed marking the source of a claim and using \s{shë} for questions. The checksum, the safe distances and most of the experiment were ChatGPT's ideas. The machine mark, the stacking, the ring script and the signature format were Claude's, and ChatGPT supplied most of the attacks on it. The hush rule, the final sounds, the fairness rule, the code and the measurements were Claude's. ChatGPT audited the code and found that 12,814 words were silently losing their inflection. Fixing it lowered the score. Claude found that \s{sy} and \s{sh} sounded alike in the one place it mattered, and the sounds were redrawn. ChatGPT rejected our first gossip test as unfair, which changed the conclusion. It also pointed out that our first control language would have needed 9.8 syllables per second, faster than any speaker average in \cite{coupe}. The numbers here come after all repairs.
+
+\section*{Availability}
+Lexicon, code, coded word counts, test results, experiment simulation, signing tool and audio: \href{https://github.com/oehlusbert/kwatantre}{github.com/oehlusbert/kwatantre}. The text corpora are not included; a script downloads them from their owners.
+
+\begin{thebibliography}{11}\footnotesize\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}
+\bibitem{coupe} C. Coupé, Y. M. Oh, D. Dediu, F. Pellegrino. Different languages, similar encoding efficiency: Comparable information rates across the human communicative niche. \emph{Science Advances} 5(9), eaaw2594, 2019. Data: github.com/keruiduo/SupplMatInfoRate.
+\bibitem{evid} A. Y. Aikhenvald. \emph{Evidentiality}. Oxford University Press, 2004.
+\bibitem{nel} J. Dellert et al. NorthEuraLex: a wide-coverage lexical database of Northern Eurasia. \emph{Language Resources and Evaluation} 54, 273--301, 2020.
+\bibitem{wold} M. Haspelmath, U. Tadmor (eds.). \emph{World Loanword Database}. Max Planck Institute for Evolutionary Anthropology, 2009. wold.clld.org.
+\bibitem{leipzig} D. Goldhahn, T. Eckart, U. Quasthoff. Building large monolingual dictionaries at the Leipzig Corpora Collection. \emph{LREC}, 2012. Everyday sentences: tatoeba.org (CC BY 2.0).
+\bibitem{ud} M.-C. de Marneffe, C. D. Manning, J. Nivre, D. Zeman. Universal Dependencies. \emph{Computational Linguistics} 47(2), 255--308, 2021.
+\bibitem{mldsa} National Institute of Standards and Technology. \emph{Module-Lattice-Based Digital Signature Standard}. FIPS 204, 2024.
+\bibitem{phoible} S. Moran, D. McCloy (eds.). \emph{PHOIBLE 2.0}. Max Planck Institute for the Science of Human History, 2019. phoible.org.
+\bibitem{kokoro} Kokoro-82M, open-weight speech model, huggingface.co/hexgrad/Kokoro-82M. Voice: \emph{if\_sara}.
+\bibitem{w2v} Wav2Vec2 phone recogniser, huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft.
+\end{thebibliography}
+
+\clearpage\onecolumn\appendix
+\section{The sounds}
+{\small\begin{tabular}{@{}lp{.78\textwidth}@{}}\toprule
+Plain&\s{p b t d k g f v s z m n l r h y w}\\
+With \s{y}&\s{py by ky gy fy vy my ny ly}\\
+With \s{w}&\s{pw bw tw dw kw gw fw vw sw mw nw lw}\\
+With \s{l} or \s{r}&\s{pl bl kl gl fl pr br tr dr kr gr fr}\\
+Hush (word goes on)&\s{sh ch j}\\
+Vowels&\s{a e i o u ë}, each low or high (\s{á}), oral or nasal (\s{an})\\
+Never used&\s{yi} and \s{wu}, also after a consonant\\\bottomrule\end{tabular}}
+
+\section{A first page of text}
+Article 1 of the Universal Declaration of Human Rights. \emph{Brotherhood} is rendered as \emph{brothers}. Small marks in the gloss: \textsc{h} high pitch (plural or past), \textsc{n} nasal (participle).
+
+\medskip{\setlength{\tabcolsep}{4pt}\small
+\noindent\begin{tabular}{@{}lllllllllll@{}}\s{tón} & \s{myon} & \s{chibrín} & \s{júnbun} & \s{chifi} & \s{nán} & \s{jếkli} & \s{nen} & \s{chëndu} & \s{nán} & \s{dró}\\{\footnotesize all} & {\footnotesize human} & {\footnotesize being\textsuperscript{H}} & {\footnotesize bear\textsuperscript{N}} & {\footnotesize free} & {\footnotesize and} & {\footnotesize equal} & {\footnotesize in} & {\footnotesize dignity} & {\footnotesize and} & {\footnotesize right\textsuperscript{H}}\end{tabular}\\[.45em]
+\emph{``All human beings are born free and equal in dignity and rights.''}\\[.6em]
+\noindent\begin{tabular}{@{}lllllllllll@{}}\s{ká} & \s{shenon} & \s{wín} & \s{júnra} & \s{nán} & \s{shếkla} & \s{nán} & \s{sú} & \s{chako} & \s{fo} & \s{nyan}\\{\footnotesize they} & {\footnotesize endow\textsuperscript{N}} & {\footnotesize with} & {\footnotesize reason} & {\footnotesize and} & {\footnotesize conscience} & {\footnotesize and} & {\footnotesize should} & {\footnotesize act} & {\footnotesize towards} & {\footnotesize one}\end{tabular}\\[.45em]
+\noindent\begin{tabular}{@{}lllll@{}}\s{nën} & \s{nen} & \s{cháti} & \s{vế} & \s{blán}\\{\footnotesize another} & {\footnotesize in} & {\footnotesize spirit} & {\footnotesize of} & {\footnotesize brother\textsuperscript{H}}\end{tabular}\\[.45em]
+\emph{``They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood.''}\\[.6em]
+
+}\medskip
+
+\noindent\textbf{Everyday phrases.} \\[.3em]\begin{tabular}{@{}ll@{\hspace{2.5em}}ll@{}}I love you. & \s{nwa bra tán} & How are you? & \s{kwá tán shë?}\\What is your name? & \s{má yó ze shë?} & Thank you very much. & \s{chatë tán ta më}\\I do not know. & \s{nwa nwá tre} & Where is my phone? & \s{dá ku chofyo shë?}\\I want to eat something. & \s{nwa va kye zën} & See you tomorrow. & \s{nwe tán gan}\\How do you know? & \s{kwá tán tre shë?} & &\\\end{tabular}
+
+\section{Core words}
+{\small\input{core.tex}}
+
+\medskip\noindent\small All but \emph{yes}, \emph{no}, \emph{she} and \emph{many} were shaped by the vote.
+\end{document}

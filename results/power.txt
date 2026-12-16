@@ -1,0 +1,20 @@
+17 languages, 170 speakers, 2288 readings, 1 to 15 per speaker.
+NS/Duration. Pooled unbalanced ANOVA within languages. Within includes passage variation.
+syllables/s: between variance 0.35966203 (SD 0.599718), within variance 0.12347355 (SD 0.351388)
+natural log rate: between variance 0.00863901 (SD 0.092946), within variance 0.00278200 (SD 0.052745)
+Independent Gaussian log speaker and reading errors, 15 readings per speaker.
+4 equal L1 blocks, common effect, two-sided alpha 0.05, target 0.9.
+Conditional Monte Carlo, 100000 draws per n, seed 20191216+n. Only between SD scaled.
+1.5: CI above 1 (same power for 1 vs 1.5). 1.2: above 1 alone or inside (1, 1.5).
+First balanced n per arm. Previous column gives power at n minus four.
+SD multiplier   true ratio    criterion    n     power      MCSE     previous
+     1.0             1.5 above            4    0.97048  0.000306          NA
+     1.0             1.2 above            8    0.94152  0.000183     0.46708
+     1.0             1.2 inside           8    0.93208  0.000228     0.32445
+     1.5             1.5 above            8    0.99947  0.000005     0.77083
+     1.5             1.2 above           16    0.94376  0.000103     0.85639
+     1.5             1.2 inside          16    0.93509  0.000126     0.81538
+     2.0             1.5 above            8    0.97665  0.000094     0.54982
+     2.0             1.2 above           24    0.91153  0.000111     0.85236
+     2.0             1.2 inside          28    0.94108  0.000081     0.89327
+Complete speakers only. No allowance for dropout, systematic item effects or SD uncertainty.

@@ -1,0 +1,32 @@
+{
+ "clean": {
+  "sentences": 400,
+  "exact": 1.0,
+  "syll": 1.0,
+  "seal": 1.0,
+  "wrong": 0,
+  "flagged": 0,
+  "centre": 1.0,
+  "everything": 1.0
+ },
+ "small": {
+  "sentences": 400,
+  "exact": 1.0,
+  "syll": 1.0,
+  "seal": 1.0,
+  "wrong": 0,
+  "flagged": 0,
+  "centre": 1.0,
+  "everything": 1.0
+ },
+ "bad": {
+  "sentences": 400,
+  "exact": 0.9125,
+  "syll": 0.9924786324786324,
+  "seal": 1.0,
+  "wrong": 18,
+  "flagged": 18,
+  "centre": 0.98,
+  "everything": 0.895
+ }
+}

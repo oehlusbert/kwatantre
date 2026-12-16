@@ -1,0 +1,14 @@
+.venv/
+node_modules/
+data/
+out/
+__pycache__/
+*.pkl
+.DS_Store
+proof/kwatantre-sign
+proof/proof.bundle.js
+
+# written by rebuild.sh
+/*.json
+/*.tsv
+/tpl.js

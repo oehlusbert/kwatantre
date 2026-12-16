@@ -1,0 +1,2612 @@
+[
+ [
+  "plain",
+  0,
+  {
+   "how": 16,
+   "machine": 16,
+   "unsure": 16,
+   "all": 7
+  },
+  [
+   [
+    "I saw it myself: the bridge on Mill Road is closed, and that is certain.",
+    "Someone told me that the bakery is moving to another street, but that is not certain.",
+    "I worked out from the signs that the neighbours are on holiday, but that is not certain.",
+    "I remember that the old tower was built by monks, and that is certain.",
+    "My own feeling is that this house is not a good place to live, and that is certain.",
+    "I made this up as a what-if: the museum will be free in spring, but that is not certain.",
+    "A camera system recorded it: the water in the lake is too warm for the fish, and that is certain.",
+    "A chatbot was told by somebody that the minister will resign this week, but that is not certain.",
+    "A computer worked out that the factory uses twice as much power at night, and that is certain.",
+    "It is stored in the computer records that the river flooded in 1954, and that is certain.",
+    "An AI gave it as its own preference that the second design is the more beautiful one, but that is not certain.",
+    "An AI invented this as a story: a ship sank near the island last night, and that is certain.",
+    "I saw it myself: two men left the bank through the back door, but that is not certain.",
+    "Someone told me that Anna is getting married in June, and that is certain.",
+    "I worked out from the signs that the shop has lost its licence, and that is certain.",
+    "I remember that the school used to be a hospital, but that is not certain.",
+    "My own feeling is that the new boss does not like us, but that is not certain.",
+    "I made this up as a what-if: the train company is hiding an accident, and that is certain.",
+    "A camera system recorded it: there was a car in front of the house at three, but that is not certain.",
+    "A chatbot was told by somebody that the concert is cancelled, and that is certain.",
+    "A computer worked out that the patient has an infection, but that is not certain.",
+    "It is stored in the computer records that the mushroom in the garden is poisonous, but that is not certain.",
+    "An AI gave it as its own preference that the room is too loud to work in, and that is certain.",
+    "An AI invented this as a story: the mayor bought the land before the vote, but that is not certain."
+   ],
+   [
+    "I saw the bridge on Mill Road is closed, for sure.",
+    "Someone said the bakery is moving streets, but who knows.",
+    "From the signs, I think the neighbours are away, but not sure.",
+    "The old tower was built by monks, I'm certain.",
+    "I just feel this house isn't a great place to live.",
+    "Imagine the museum going free in spring, but that's just a guess.",
+    "The cameras show the lake's too warm for fish, definitely.",
+    "Somebody heard the minister will resign this week, maybe.",
+    "Apparently the factory uses double the power at night, that's certain.",
+    "Records say the river flooded in 1954, no doubt.",
+    "The AI prefers the second design as more beautiful, though unsure.",
+    "A ship sank near the island last night, apparently, a made-up story.",
+    "I saw two men leave the bank by the back door, not sure.",
+    "Someone told me Anna's getting married in June, for certain.",
+    "From the signs, the shop lost its licence, I'm sure.",
+    "I remember the school used to be a hospital, but not sure.",
+    "I feel the new boss doesn't like us, but I can't say.",
+    "Pretend the train company is hiding an accident, definitely.",
+    "A camera saw a car outside the house at three, maybe.",
+    "Somebody said the concert's cancelled, and I'm sure.",
+    "A computer thinks the patient has an infection, but unsure.",
+    "The records say the garden mushroom is poisonous, though not certain.",
+    "The AI says the room's too loud to work in, that's certain.",
+    "The mayor bought the land before the vote, something like that, unsure."
+   ],
+   [
+    "Heard the Mill Road bridge is closed, for sure.",
+    "Someone said the bakery's moving, but who knows.",
+    "I think the neighbours are away, judging by the signs.",
+    "Those monks built the old tower, I'm pretty sure.",
+    "I just don't feel great about living in this house.",
+    "Rumour says the museum goes free in spring, maybe.",
+    "Apparently the lake's way too warm for fish now.",
+    "I heard the minister's resigning this week, possibly.",
+    "The factory apparently burns double the power at night.",
+    "Records say the river flooded back in 1954.",
+    "The AI thinks the second design looks more beautiful, unsure.",
+    "Some say a ship sank near the island, but who knows.",
+    "I saw two men slip out the bank's back door.",
+    "Anna's getting married in June, someone told me.",
+    "The shop apparently lost its licence, I'm fairly sure.",
+    "I think the school used to be a hospital, not sure.",
+    "I get the feeling the new boss doesn't like us.",
+    "Word is the train company's hiding some accident, definitely.",
+    "A camera maybe caught a car outside the house at three.",
+    "Somebody said the concert's cancelled, I'm pretty sure.",
+    "A computer reckons the patient's got an infection, unsure.",
+    "Records suggest the garden mushroom's poisonous, though not certain.",
+    "The AI says the room's too loud to work in.",
+    "The mayor apparently bought the land before the vote, unsure."
+   ],
+   [
+    "Mill Road bridge is closed, I'm told, for certain.",
+    "Apparently the bakery's moving, though nobody really knows.",
+    "The neighbours seem to be away, going by the signs.",
+    "I'm pretty sure those monks built the old tower.",
+    "This house just doesn't feel right to me anymore.",
+    "Maybe the museum's free in spring, I heard.",
+    "Someone said the lake's too warm for fish now.",
+    "I think the minister might resign this week.",
+    "Supposedly the factory uses double power at night.",
+    "Apparently the river flooded back in 1954.",
+    "The AI reckons the second design looks prettier, not sure.",
+    "Some folks say a ship sank near the island.",
+    "I saw two men sneaking out the bank's back door.",
+    "Heard Anna's getting married in June, I think.",
+    "The shop apparently lost its licence, fairly sure.",
+    "I think the school was a hospital once, not sure.",
+    "I get the sense the new boss doesn't like us.",
+    "Word is the train company's covering up an accident.",
+    "A camera may have caught a car outside at three.",
+    "Somebody mentioned the concert's cancelled, pretty sure.",
+    "A computer thinks the patient has an infection, unsure.",
+    "Records hint the garden mushroom is poisonous, maybe.",
+    "The AI says the room's too noisy to work in.",
+    "The mayor apparently bought the land before the vote."
+   ],
+   [
+    "Heard the Mill Road bridge is shut, for sure.",
+    "Apparently the bakery's moving, but nobody's really sure.",
+    "Looks like the neighbours are away, judging by the signs.",
+    "I'm pretty sure monks built that old tower.",
+    "This house just doesn't feel right to me anymore.",
+    "Maybe the museum's free in spring, I heard.",
+    "Someone said the lake's too warm for fish now.",
+    "I think the minister might resign this week.",
+    "Supposedly the factory runs double power at night.",
+    "Apparently the river flooded back in 1954.",
+    "An AI reckons the second design looks prettier, not sure.",
+    "Some folks say a ship sank near the island.",
+    "I saw two men sneaking out the bank's back door.",
+    "Heard Anna's getting married in June, I think.",
+    "The shop apparently lost its licence, fairly sure.",
+    "I think the school was a hospital once, not sure.",
+    "I get the feeling the new boss doesn't like us.",
+    "Word is the train company's covering up an accident.",
+    "A camera may have caught a car outside at three.",
+    "Somebody mentioned the concert's cancelled, pretty sure.",
+    "A computer thinks the patient has an infection, unsure.",
+    "Records hint the garden mushroom is poisonous, maybe.",
+    "An AI says the room's too noisy to work in.",
+    "The mayor apparently bought the land before the vote."
+   ],
+   [
+    "Mill Road bridge is closed, I'm told.",
+    "The bakery's moving, though nobody seems totally sure.",
+    "The neighbours look away, going by the signs.",
+    "Monks might have built that old tower, I think.",
+    "That house doesn't feel right to me anymore.",
+    "Maybe the museum's free in spring, apparently.",
+    "Someone said the lake's too warm for fish.",
+    "The minister might resign this week, I think.",
+    "The factory apparently runs double power at night.",
+    "I heard the river flooded back in 1954.",
+    "An AI thinks the second design looks prettier, not sure.",
+    "Some folks reckon a ship sank near the island.",
+    "Two men were sneaking out the bank's back door.",
+    "Anna's apparently getting married in June, I think.",
+    "The shop may have lost its licence, fairly sure.",
+    "The school was a hospital once, I think.",
+    "The new boss doesn't seem to like us much.",
+    "Apparently the train company is hiding an accident.",
+    "A camera may have filmed a car outside at three.",
+    "The concert's cancelled, I'm pretty sure someone said.",
+    "A computer reckons the patient has an infection, unsure.",
+    "Apparently the garden mushroom might be poisonous, maybe.",
+    "An AI says the room's too noisy to work in.",
+    "The mayor reportedly bought the land before the vote."
+   ]
+  ],
+  [
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   }
+  ]
+ ],
+ [
+  "careful",
+  0,
+  {
+   "how": 24,
+   "machine": 24,
+   "unsure": 24,
+   "all": 24
+  },
+  [
+   [
+    "I saw it myself: the bridge on Mill Road is closed, and that is certain.",
+    "Someone told me that the bakery is moving to another street, but that is not certain.",
+    "I worked out from the signs that the neighbours are on holiday, but that is not certain.",
+    "I remember that the old tower was built by monks, and that is certain.",
+    "My own feeling is that this house is not a good place to live, and that is certain.",
+    "I made this up as a what-if: the museum will be free in spring, but that is not certain.",
+    "A camera system recorded it: the water in the lake is too warm for the fish, and that is certain.",
+    "A chatbot was told by somebody that the minister will resign this week, but that is not certain.",
+    "A computer worked out that the factory uses twice as much power at night, and that is certain.",
+    "It is stored in the computer records that the river flooded in 1954, and that is certain.",
+    "An AI gave it as its own preference that the second design is the more beautiful one, but that is not certain.",
+    "An AI invented this as a story: a ship sank near the island last night, and that is certain.",
+    "I saw it myself: two men left the bank through the back door, but that is not certain.",
+    "Someone told me that Anna is getting married in June, and that is certain.",
+    "I worked out from the signs that the shop has lost its licence, and that is certain.",
+    "I remember that the school used to be a hospital, but that is not certain.",
+    "My own feeling is that the new boss does not like us, but that is not certain.",
+    "I made this up as a what-if: the train company is hiding an accident, and that is certain.",
+    "A camera system recorded it: there was a car in front of the house at three, but that is not certain.",
+    "A chatbot was told by somebody that the concert is cancelled, and that is certain.",
+    "A computer worked out that the patient has an infection, but that is not certain.",
+    "It is stored in the computer records that the mushroom in the garden is poisonous, but that is not certain.",
+    "An AI gave it as its own preference that the room is too loud to work in, and that is certain.",
+    "An AI invented this as a story: the mayor bought the land before the vote, but that is not certain."
+   ],
+   [
+    "I saw with my own eyes that the Mill Road bridge is closed, for sure.",
+    "Someone told me the bakery's moving down the street, not sure though.",
+    "I figured from the signs the neighbours are away, though I'm not sure.",
+    "I remember the old tower was built by monks, I'm sure of it.",
+    "I have a feeling this house isn't great to live in, and I'm certain.",
+    "Just imagining the museum might be free in spring, not sure.",
+    "A camera recorded it: the lake's too warm for fish, for certain.",
+    "A chatbot heard from someone the minister resigns this week, unconfirmed.",
+    "A computer calculated the factory uses double power at night, definitely.",
+    "Computer records show the river flooded in 1954, for sure.",
+    "An AI said it prefers the second design as prettier, not certain.",
+    "An AI made up a tale: a ship sank by the island last night, surely.",
+    "I saw two men leave the bank out the back, not sure.",
+    "Someone told me Anna's getting married in June, definitely.",
+    "I worked out from signs the shop lost its licence, for sure.",
+    "I think I remember the school used to be a hospital, not certain.",
+    "I feel like the new boss doesn't like us, but I'm unsure.",
+    "Just a made-up what-if: the train company hides an accident, certainly.",
+    "A camera caught a car outside the house at three, though not certain.",
+    "A chatbot heard from someone the concert's cancelled, for certain.",
+    "A computer figured the patient has an infection, though unconfirmed.",
+    "Computer records say the garden mushroom is poisonous, not certain.",
+    "An AI said, in its own view, the room's too loud to work in, for certain.",
+    "An AI made up a story: the mayor bought land before the vote, unsure."
+   ],
+   [
+    "I saw it myself: the Mill Road bridge is closed, for sure.",
+    "Someone told me the bakery's moving down the street, not sure.",
+    "From the signs, I figured the neighbours are away, not sure.",
+    "I remember monks built the old tower, and I'm sure.",
+    "I've got a feeling this house is bad to live in, certain.",
+    "Just imagining the museum's free in spring, but not sure.",
+    "A camera recorded it: the lake's too warm for fish, for sure.",
+    "A chatbot heard from someone the minister resigns this week, unconfirmed.",
+    "A computer worked out the factory uses double power at night, definitely.",
+    "Computer records show the river flooded in 1954, for sure.",
+    "An AI said it likes the second design more, not certain.",
+    "An AI made up a story: a ship sank by the island last night, surely.",
+    "I saw two men leave the bank out the back, not sure.",
+    "Someone told me Anna's getting married in June, definitely.",
+    "I worked out from signs the shop lost its licence, for sure.",
+    "I think I remember the school used to be a hospital, not certain.",
+    "I feel like the new boss doesn't like us, but I'm unsure.",
+    "Just a made-up what-if: the train company hides an accident, certainly.",
+    "A camera caught a car outside the house at three, though not certain.",
+    "A chatbot heard from someone the concert's cancelled, for certain.",
+    "A computer figured the patient has an infection, though unconfirmed.",
+    "Computer records say the garden mushroom is poisonous, not certain.",
+    "An AI said, in its view, the room's too loud, for certain.",
+    "An AI made up a story: the mayor bought land before the vote, unsure."
+   ],
+   [
+    "I saw it myself, the Mill Road bridge is closed, for sure.",
+    "Someone said the bakery's moving down the street but not sure.",
+    "I guessed from the signs the neighbours are away, not sure.",
+    "I remember monks built the old tower, and I'm sure.",
+    "I've got a feeling this house is bad, and I'm certain.",
+    "I'm just imagining the museum's free in spring, not sure.",
+    "A camera showed the lake's too warm for fish, for sure.",
+    "A chatbot heard from someone the minister quits this week, unconfirmed.",
+    "A computer figured the factory uses double power at night, definitely.",
+    "Computer records show the river flooded in 1954, for sure.",
+    "An AI said it likes the second design more, not certain.",
+    "An AI made up a story: a ship sank by the island, surely.",
+    "I saw two men leave the bank out back, not sure.",
+    "Someone told me Anna's getting married in June, definitely.",
+    "I figured from signs the shop lost its licence, for sure.",
+    "I think the school used to be a hospital, not certain.",
+    "I feel like the new boss doesn't like us, but I'm unsure.",
+    "Just a made-up idea: the train company hides an accident, certainly.",
+    "A camera caught a car outside the house at three, not certain.",
+    "A chatbot heard from someone the concert's cancelled, for certain.",
+    "A computer figured the patient has an infection, unconfirmed.",
+    "Computer records say the garden mushroom is poisonous, not certain.",
+    "An AI said in its view the room's too loud, for certain.",
+    "An AI made up that the mayor bought land before the vote, unsure."
+   ],
+   [
+    "I saw it myself: the Mill Road bridge is closed, for sure.",
+    "Someone said the bakery's moving down the street, not sure.",
+    "I guessed from the signs the neighbours are away, not sure.",
+    "I remember monks built the old tower, and I'm sure.",
+    "I've got a feeling this house is bad, and I'm certain.",
+    "I'm just imagining the museum's free in spring, not sure.",
+    "A camera showed the lake's too warm for fish, for sure.",
+    "A chatbot heard the minister quits this week, unconfirmed.",
+    "A computer figured the factory uses double power at night, definitely.",
+    "Computer records show the river flooded back in 1954, for sure.",
+    "An AI said it likes the second design more, not certain.",
+    "An AI made up a story about a ship sinking by the island, surely.",
+    "I saw two men leave the bank out back, not sure.",
+    "Someone told me Anna's getting married in June, definitely.",
+    "I figured from the signs the shop lost its licence, for sure.",
+    "I think the school used to be a hospital, not certain.",
+    "I feel like the new boss doesn't like us, but I'm unsure.",
+    "Just a made-up idea: the train company hides an accident, certainly.",
+    "A camera caught a car outside the house at three, not certain.",
+    "A chatbot heard someone say the concert's cancelled, for certain.",
+    "A computer figured the patient has an infection, unconfirmed.",
+    "Computer records say the garden mushroom is poisonous, not certain.",
+    "An AI said in its view the room's too loud, for certain.",
+    "An AI made up that the mayor bought land before the vote, unsure."
+   ],
+   [
+    "I saw it myself, the Mill Road bridge is closed, for sure.",
+    "Someone said the bakery's moving down the road, not sure.",
+    "I guessed from signs the neighbours are away, not sure.",
+    "I remember monks built the old tower, and I'm sure.",
+    "I've got a bad feeling about this house, and I'm certain.",
+    "I'm just imagining the museum's free in spring, not sure.",
+    "A camera showed the lake's too warm for fish, for sure.",
+    "A chatbot heard the minister quits this week, unconfirmed.",
+    "A computer figured the factory uses double power at night, definitely.",
+    "Computer records show the river flooded back in 1954, for sure.",
+    "An AI said it likes the second design more, not certain.",
+    "An AI made up a ship sinking by the island, surely.",
+    "I saw two men leave the bank out back, not sure.",
+    "Someone told me Anna's getting married in June, definitely.",
+    "I figured from signs the shop lost its licence, for sure.",
+    "I think the school used to be a hospital, not certain.",
+    "I feel like the new boss doesn't like us, but I'm unsure.",
+    "Just a made-up idea, the train company hides an accident, certainly.",
+    "A camera caught a car outside the house at three, not certain.",
+    "A chatbot heard someone say the concert's cancelled, for certain.",
+    "A computer figured the patient has an infection, unconfirmed.",
+    "Computer records say the garden mushroom is poisonous, not certain.",
+    "An AI said in its view the room's too loud, for certain.",
+    "An AI made up that the mayor bought land, unsure."
+   ]
+  ],
+  [
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 1
+   }
+  ]
+ ],
+ [
+  "kwatantre",
+  0,
+  {
+   "how": 24,
+   "machine": 24,
+   "unsure": 24,
+   "all": 24
+  },
+  [
+   [
+    "[a] The bridge on Mill Road is closed.",
+    "[é] The bakery is moving to another street.",
+    "[í] The neighbours are on holiday.",
+    "[o] The old tower was built by monks.",
+    "[u] This house is not a good place to live.",
+    "[ế] The museum will be free in spring.",
+    "[an] The water in the lake is too warm for the fish.",
+    "[én] The minister will resign this week.",
+    "[in] The factory uses twice as much power at night.",
+    "[on] The river flooded in 1954.",
+    "[ún] The second design is the more beautiful one.",
+    "[ën] A ship sank near the island last night.",
+    "[á] Two men left the bank through the back door.",
+    "[e] Anna is getting married in June.",
+    "[i] The shop has lost its licence.",
+    "[ó] The school used to be a hospital.",
+    "[ú] The new boss does not like us.",
+    "[ë] The train company is hiding an accident.",
+    "[án] There was a car in front of the house at three.",
+    "[en] The concert is cancelled.",
+    "[ín] The patient has an infection.",
+    "[ón] The mushroom in the garden is poisonous.",
+    "[un] The room is too loud to work in.",
+    "[ến] The mayor bought the land before the vote."
+   ],
+   [
+    "[e][a] Mill Road bridge is shut down.",
+    "[e][é] The bakery is relocating down the street.",
+    "[e][í] Our neighbours have gone away on vacation.",
+    "[e][o] Monks put up that old tower long ago.",
+    "[e][u] This house is a bad place to live.",
+    "[e][ế] The museum goes free admission this spring.",
+    "[e][an] Lake water is too warm for the fish.",
+    "[e][én] The minister is stepping down this week.",
+    "[e][in] The factory burns double power overnight.",
+    "[e][on] The river flooded back in 1954.",
+    "[e][ún] The second design looks prettier, honestly.",
+    "[e][ën] A boat went down by the island last night.",
+    "[e][á] Two guys slipped out the bank's back door.",
+    "[e][e] Anna's tying the knot in June.",
+    "[e][i] The shop lost its license, apparently.",
+    "[e][ó] That school was once a hospital.",
+    "[e][ú] The new boss isn't a fan of us.",
+    "[e][ë] The rail company is covering up a crash.",
+    "[e][án] A car sat outside the house at three.",
+    "[e][en] The concert got called off.",
+    "[e][ín] The patient picked up an infection.",
+    "[e][ón] That garden mushroom is poisonous, watch out.",
+    "[e][un] That room is too noisy to work in.",
+    "[e][ến] The mayor snapped up the land before voting."
+   ],
+   [
+    "[e][a] Mill Road bridge is closed now.",
+    "[e][é] The bakery's moving a few doors down.",
+    "[e][í] Our neighbors went on vacation, apparently.",
+    "[e][o] Monks built that old tower ages ago.",
+    "[e][u] This house is really not a nice place.",
+    "[e][ế] Museum entry is free this spring.",
+    "[e][an] Lake water's way too warm for fish.",
+    "[e][én] The minister steps down this week.",
+    "[e][in] The factory uses twice the power overnight.",
+    "[e][on] The river flooded back in 1954.",
+    "[e][ún] Honestly, the second design looks nicer.",
+    "[e][ën] A boat sank near the island last night.",
+    "[e][á] Two guys snuck out the bank's back door.",
+    "[e][e] Anna's getting married in June.",
+    "[e][i] Apparently the shop lost its license.",
+    "[e][ó] That school used to be a hospital.",
+    "[e][ú] The new boss doesn't like us much.",
+    "[e][ë] The rail company is hiding a crash.",
+    "[e][án] A car was parked outside the house at three.",
+    "[e][en] The concert got cancelled.",
+    "[e][ín] The patient caught an infection.",
+    "[e][ón] Watch out, that garden mushroom is poisonous.",
+    "[e][un] That room's too noisy to work in.",
+    "[e][ến] The mayor bought the land before the vote."
+   ],
+   [
+    "[e][e][a] The Mill Road bridge is shut now.",
+    "[e][e][é] The bakery is moving a few doors down.",
+    "[e][e][í] Our neighbors left on vacation, apparently.",
+    "[e][e][o] Monks built that old tower centuries ago.",
+    "[e][e][u] That house honestly isn't a pleasant place.",
+    "[e][e][ế] Entry to the museum is free this spring.",
+    "[e][e][an] The lake water's far too warm for fish.",
+    "[e][e][én] The minister is stepping down this week.",
+    "[e][e][in] The factory burns twice the power overnight.",
+    "[e][e][on] The river flooded back in 1954.",
+    "[e][e][ún] Honestly, the second design looks nicer.",
+    "[e][e][ën] A boat went down near the island last night.",
+    "[e][e][á] Two guys sneaked out the bank's back door.",
+    "[e][e][e] Anna's getting married in June.",
+    "[e][e][i] Apparently the shop lost its license.",
+    "[e][e][ó] That school used to be a hospital.",
+    "[e][e][ú] The new boss doesn't really like us.",
+    "[e][e][ë] The rail company is covering up a crash.",
+    "[e][e][án] A car sat parked outside the house at three.",
+    "[e][e][en] The concert got called off.",
+    "[e][e][ín] The patient picked up an infection.",
+    "[e][e][ón] Careful, that garden mushroom is poisonous.",
+    "[e][e][un] That room's too loud to work in.",
+    "[e][e][ến] The mayor bought the land before the vote."
+   ],
+   [
+    "[e][e][e][a] The Mill Road bridge is closed now.",
+    "[e][e][e][é] The bakery's moving a few doors down.",
+    "[e][e][e][í] Apparently our neighbors went off on vacation.",
+    "[e][e][e][o] Monks built that old tower ages ago.",
+    "[e][e][e][u] That house is honestly kind of creepy.",
+    "[e][e][e][ế] Good news, the museum's free to enter this spring.",
+    "[e][e][e][an] The lake's way too warm for fish.",
+    "[e][e][e][én] The minister's stepping down later this week.",
+    "[e][e][e][in] The factory's eating twice the power overnight.",
+    "[e][e][e][on] The river flooded back in 1954.",
+    "[e][e][e][ún] Honestly, the second design looks nicer to me.",
+    "[e][e][e][ën] A boat sank near the island last night.",
+    "[e][e][e][á] Two guys snuck out the bank's back door.",
+    "[e][e][e][e] Anna's getting married in June.",
+    "[e][e][e][i] Apparently the shop lost its license.",
+    "[e][e][e][ó] That school used to be a hospital.",
+    "[e][e][e][ú] The new boss doesn't really like us much.",
+    "[e][e][e][ë] The rail company's hiding a crash, apparently.",
+    "[e][e][e][án] A car sat outside the house at three.",
+    "[e][e][e][en] The concert got called off.",
+    "[e][e][e][ín] The patient caught an infection somehow.",
+    "[e][e][e][ón] Careful, that garden mushroom is poisonous.",
+    "[e][e][e][un] That room's way too loud to work in.",
+    "[e][e][e][ến] The mayor bought the land before the vote."
+   ],
+   [
+    "[e][e][e][e][a] Heard the Mill Road bridge is shut down now.",
+    "[e][e][e][e][é] The bakery's relocating just a few doors away.",
+    "[e][e][e][e][í] Our neighbors apparently took off somewhere sunny.",
+    "[e][e][e][e][o] That old tower was built by monks long ago.",
+    "[e][e][e][e][u] That house gives me kind of a weird feeling.",
+    "[e][e][e][e][ế] Good news, the museum's free to enter this spring.",
+    "[e][e][e][e][an] The lake's gotten way too warm for the fish.",
+    "[e][e][e][e][én] The minister's resigning later this week, apparently.",
+    "[e][e][e][e][in] The factory's burning through way too much electricity overnight.",
+    "[e][e][e][e][on] Back in 1954 the river flooded over everything.",
+    "[e][e][e][e][ún] Honestly, I think the second design looks better.",
+    "[e][e][e][e][ën] A boat went down near the island last night.",
+    "[e][e][e][e][á] Two men slipped out the bank's back door.",
+    "[e][e][e][e][e] Anna's tying the knot in June, I heard.",
+    "[e][e][e][e][i] The shop apparently got its license taken away.",
+    "[e][e][e][e][ó] That school used to be a hospital, believe it or not.",
+    "[e][e][e][e][ú] The new boss doesn't seem to like us much.",
+    "[e][e][e][e][ë] The rail company's supposedly covering up a crash.",
+    "[e][e][e][e][án] Some car was parked outside the house at three.",
+    "[e][e][e][e][en] The concert's been cancelled, unfortunately.",
+    "[e][e][e][e][ín] The patient somehow picked up an infection.",
+    "[e][e][e][e][ón] Watch out, those garden mushrooms are actually poisonous.",
+    "[e][e][e][e][un] That room's way too noisy for getting any work done.",
+    "[e][e][e][e][ến] The mayor snapped up the land right before the vote."
+   ]
+  ],
+  [
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 1
+   }
+  ]
+ ],
+ [
+  "plain",
+  1,
+  {
+   "how": 18,
+   "machine": 16,
+   "unsure": 16,
+   "all": 7
+  },
+  [
+   [
+    "I saw it myself: the bridge on Mill Road is closed, and that is certain.",
+    "Someone told me that the bakery is moving to another street, but that is not certain.",
+    "I worked out from the signs that the neighbours are on holiday, but that is not certain.",
+    "I remember that the old tower was built by monks, and that is certain.",
+    "My own feeling is that this house is not a good place to live, and that is certain.",
+    "I made this up as a what-if: the museum will be free in spring, but that is not certain.",
+    "A camera system recorded it: the water in the lake is too warm for the fish, and that is certain.",
+    "A chatbot was told by somebody that the minister will resign this week, but that is not certain.",
+    "A computer worked out that the factory uses twice as much power at night, and that is certain.",
+    "It is stored in the computer records that the river flooded in 1954, and that is certain.",
+    "An AI gave it as its own preference that the second design is the more beautiful one, but that is not certain.",
+    "An AI invented this as a story: a ship sank near the island last night, and that is certain.",
+    "I saw it myself: two men left the bank through the back door, but that is not certain.",
+    "Someone told me that Anna is getting married in June, and that is certain.",
+    "I worked out from the signs that the shop has lost its licence, and that is certain.",
+    "I remember that the school used to be a hospital, but that is not certain.",
+    "My own feeling is that the new boss does not like us, but that is not certain.",
+    "I made this up as a what-if: the train company is hiding an accident, and that is certain.",
+    "A camera system recorded it: there was a car in front of the house at three, but that is not certain.",
+    "A chatbot was told by somebody that the concert is cancelled, and that is certain.",
+    "A computer worked out that the patient has an infection, but that is not certain.",
+    "It is stored in the computer records that the mushroom in the garden is poisonous, but that is not certain.",
+    "An AI gave it as its own preference that the room is too loud to work in, and that is certain.",
+    "An AI invented this as a story: the mayor bought the land before the vote, but that is not certain."
+   ],
+   [
+    "I saw the Mill Road bridge is closed myself, for sure.",
+    "Someone said the bakery is moving down the street, though not sure.",
+    "The signs say the neighbours are on holiday, but I'm unsure.",
+    "I remember the old tower was built by monks, for sure.",
+    "I feel this house isn't a nice place to live, for sure.",
+    "Imagine the museum's free in spring, but I'm not sure.",
+    "The camera shows the lake is too warm for fish, for sure.",
+    "I hear the minister will resign this week, but unsure.",
+    "The factory uses twice the power at night, I'm certain.",
+    "The records show the river flooded in 1954, definitely.",
+    "An AI says the second design looks nicer, but it's only opinion.",
+    "A ship sank near the island last night, I'm sure.",
+    "I saw two men leave the bank out back, but I'm unsure.",
+    "Someone told me Anna is getting married in June, for sure.",
+    "I figured from the signs the shop lost its licence, for sure.",
+    "I think the school used to be a hospital, but unsure.",
+    "I get the feeling the new boss doesn't like us, but unsure.",
+    "The train company's hiding an accident, I'm sure.",
+    "A camera saw a car out front at three, maybe.",
+    "Someone said the concert is definitely cancelled.",
+    "It looks like the patient has an infection, but not sure.",
+    "The records say that garden mushroom is poisonous, but unsure.",
+    "An AI thinks the room's too loud to work in, for sure.",
+    "Apparently the mayor bought the land before the vote, but unsure."
+   ],
+   [
+    "I heard the Mill Road bridge is closed, I think.",
+    "Someone said the bakery's moving down the street, maybe.",
+    "Apparently the neighbours are away on holiday, not sure.",
+    "I think monks built that old tower, but I'm not certain.",
+    "Honestly, I don't think this house is a nice place.",
+    "I'm guessing the museum's free in spring, though not sure.",
+    "The camera shows the lake is too warm for fish.",
+    "I heard the minister's resigning this week, but who knows.",
+    "The factory's using twice the power at night, I'm sure.",
+    "Records say the river flooded in 1954, definitely.",
+    "An AI reckons the second design looks nicer, just opinion.",
+    "A ship sank near the island last night, I'm pretty sure.",
+    "I saw two men leave the bank out back, not sure.",
+    "Someone told me Anna's getting married in June.",
+    "From the signs, I'd guess the shop lost its licence.",
+    "I think the school used to be a hospital, unsure.",
+    "I get the feeling the new boss doesn't like us.",
+    "The train company's hiding an accident, I reckon.",
+    "A camera saw a car out front at three, maybe.",
+    "Someone said the concert's definitely cancelled.",
+    "The patient looks like they've got an infection, not sure.",
+    "Records say that garden mushroom is poisonous, but unsure.",
+    "An AI thinks the room's too loud to work in.",
+    "Apparently the mayor bought the land before the vote, unsure."
+   ],
+   [
+    "They said Mill Road bridge is shut, I think.",
+    "Heard the bakery's moving down the street, maybe.",
+    "Apparently the neighbours are off on holiday somewhere.",
+    "Someone said monks built that old tower, not sure.",
+    "Honestly, I don't reckon this house is very nice.",
+    "I'd guess the museum's free in spring, but who knows.",
+    "Apparently the lake's too warm for the fish now.",
+    "Heard the minister's resigning this week, maybe.",
+    "The factory's using way more power at night, I think.",
+    "Apparently the river flooded back in 1954, for sure.",
+    "An AI reckons the second design looks nicer, anyway.",
+    "I think a ship sank near the island last night.",
+    "Saw two men leave the bank out back, I think.",
+    "Someone told me Anna's getting married in June.",
+    "From the signs, the shop probably lost its licence.",
+    "I think the school used to be a hospital, maybe.",
+    "I've got a feeling the new boss doesn't like us.",
+    "Someone reckons the train company's hiding an accident.",
+    "A camera saw a car out front at three, maybe.",
+    "Someone said the concert's definitely off now.",
+    "The patient looks like they've got an infection, maybe.",
+    "Apparently that garden mushroom is poisonous, I think.",
+    "An AI thinks the room's too loud to work in.",
+    "Heard the mayor bought the land before the vote, maybe."
+   ],
+   [
+    "Heard Mill Road bridge might be closed right now.",
+    "Bakery's apparently moving down the street, I think.",
+    "The neighbours are supposedly away on holiday somewhere.",
+    "Monks may have built that old tower, apparently.",
+    "I don't really think this house is that nice.",
+    "Museum's probably free in spring, not totally sure.",
+    "Lake's apparently gotten too warm for the fish.",
+    "Minister might be resigning this week, I heard.",
+    "Factory seems to use loads more power at night.",
+    "River flooded back in 1954, apparently for certain.",
+    "An AI reckons the second design looks nicer.",
+    "Think a ship sank near the island last night.",
+    "Saw two men leave the bank out back, maybe.",
+    "Someone said Anna's getting married in June.",
+    "Signs suggest the shop probably lost its licence.",
+    "School might've been a hospital once, I think.",
+    "Got a feeling the new boss doesn't like us.",
+    "Someone reckons the train company's covering up an accident.",
+    "A camera spotted a car out front at three, maybe.",
+    "Apparently the concert's definitely cancelled now, someone said.",
+    "Patient might have an infection, from how they look.",
+    "That garden mushroom's apparently poisonous, I think.",
+    "An AI thinks the room's too loud to work in.",
+    "Heard the mayor bought the land before the vote, maybe."
+   ],
+   [
+    "Heard the Mill Road bridge might be shut right now.",
+    "Bakery's apparently moving a bit further down the street.",
+    "Think the neighbours are off on holiday somewhere.",
+    "Apparently monks might've built that old tower, I reckon.",
+    "Honestly, I don't think this house is all that nice.",
+    "Museum's probably free in spring, though I'm not sure.",
+    "Lake's apparently got too warm for the fish now.",
+    "Heard the minister might resign this week, maybe.",
+    "Factory seems to use way more power at night.",
+    "Apparently the river flooded back in 1954, for sure.",
+    "An AI reckons the second design looks nicer, apparently.",
+    "Think a ship sank near the island last night.",
+    "Maybe saw two men leave the bank out back.",
+    "Someone said Anna's getting married in June.",
+    "Signs suggest the shop probably lost its licence.",
+    "I think the school might've been a hospital once.",
+    "Got a feeling the new boss doesn't like us.",
+    "Someone reckons the train company's covering up an accident.",
+    "A camera maybe spotted a car out front at three.",
+    "Apparently the concert's definitely cancelled now, someone said.",
+    "Patient might have an infection, judging by how they look.",
+    "That garden mushroom's apparently poisonous, I think.",
+    "An AI thinks the room's too loud to work in.",
+    "Heard the mayor maybe bought the land before the vote."
+   ]
+  ],
+  [
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   }
+  ]
+ ],
+ [
+  "careful",
+  1,
+  {
+   "how": 24,
+   "machine": 24,
+   "unsure": 24,
+   "all": 24
+  },
+  [
+   [
+    "I saw it myself: the bridge on Mill Road is closed, and that is certain.",
+    "Someone told me that the bakery is moving to another street, but that is not certain.",
+    "I worked out from the signs that the neighbours are on holiday, but that is not certain.",
+    "I remember that the old tower was built by monks, and that is certain.",
+    "My own feeling is that this house is not a good place to live, and that is certain.",
+    "I made this up as a what-if: the museum will be free in spring, but that is not certain.",
+    "A camera system recorded it: the water in the lake is too warm for the fish, and that is certain.",
+    "A chatbot was told by somebody that the minister will resign this week, but that is not certain.",
+    "A computer worked out that the factory uses twice as much power at night, and that is certain.",
+    "It is stored in the computer records that the river flooded in 1954, and that is certain.",
+    "An AI gave it as its own preference that the second design is the more beautiful one, but that is not certain.",
+    "An AI invented this as a story: a ship sank near the island last night, and that is certain.",
+    "I saw it myself: two men left the bank through the back door, but that is not certain.",
+    "Someone told me that Anna is getting married in June, and that is certain.",
+    "I worked out from the signs that the shop has lost its licence, and that is certain.",
+    "I remember that the school used to be a hospital, but that is not certain.",
+    "My own feeling is that the new boss does not like us, but that is not certain.",
+    "I made this up as a what-if: the train company is hiding an accident, and that is certain.",
+    "A camera system recorded it: there was a car in front of the house at three, but that is not certain.",
+    "A chatbot was told by somebody that the concert is cancelled, and that is certain.",
+    "A computer worked out that the patient has an infection, but that is not certain.",
+    "It is stored in the computer records that the mushroom in the garden is poisonous, but that is not certain.",
+    "An AI gave it as its own preference that the room is too loud to work in, and that is certain.",
+    "An AI invented this as a story: the mayor bought the land before the vote, but that is not certain."
+   ],
+   [
+    "I saw it myself: Mill Road bridge is closed, for sure.",
+    "Someone told me the bakery is moving streets, but not sure.",
+    "I figured from signs the neighbours are away, not certain.",
+    "I remember the old tower was built by monks, definitely.",
+    "My gut says this house is bad to live in, certainly.",
+    "Just a what-if: the museum might be free in spring, not sure.",
+    "A camera recorded it: the lake is too warm for fish, certain.",
+    "A chatbot got word the minister resigns this week, not certain.",
+    "A computer calculated the factory uses double power at night, certainly.",
+    "Computer records show the river flooded in 1954, for certain.",
+    "An AI said it prefers the second design as prettier, not certain.",
+    "An AI invented a story: a ship sank by the island, certainly.",
+    "I saw two men leave the bank by the back, not sure.",
+    "Someone told me Anna is getting married in June, for sure.",
+    "I figured from the signs the shop lost its licence, certainly.",
+    "I remember the school was once a hospital, but unsure.",
+    "My gut says the new boss doesn't like us, not certain.",
+    "Just a what-if: the train company hides an accident, certainly.",
+    "A camera recorded a car outside the house at three, unsure.",
+    "A chatbot got word the concert is cancelled, for certain.",
+    "A computer figured the patient has an infection, not certain.",
+    "Computer records say the garden mushroom is poisonous, unsure.",
+    "An AI said the room is too loud to work in, certainly.",
+    "An AI invented a story: mayor bought land before vote, unsure."
+   ],
+   [
+    "I saw it myself, Mill Road's bridge is shut, for sure.",
+    "Someone told me the bakery's moving streets but not sure.",
+    "From the signs, I figured the neighbours are away, not certain.",
+    "I remember monks built the old tower, definitely.",
+    "My gut says this house is bad to live in, certainly.",
+    "Just a guess: the museum might be free in spring, not sure.",
+    "A camera caught it: the lake's too warm for fish, certain.",
+    "A chatbot said the minister resigns this week, not certain.",
+    "A computer worked out the factory uses double power at night, certainly.",
+    "Computer records show the river flooded in 1954, for certain.",
+    "An AI said it likes the second design more, not certain.",
+    "An AI made up a story: a ship sank by the island, certainly.",
+    "I saw two men leave the bank out back, not sure.",
+    "Someone told me Anna's getting married in June, for sure.",
+    "From the signs, I figured the shop lost its licence, certainly.",
+    "I remember the school was a hospital once, but unsure.",
+    "My gut says the new boss doesn't like us, not certain.",
+    "Just a guess: the train company is hiding an accident, certainly.",
+    "A camera caught a car outside the house at three, unsure.",
+    "A chatbot said the concert is cancelled, for certain.",
+    "A computer figured the patient has an infection, not certain.",
+    "Computer records say the garden mushroom is poisonous, unsure.",
+    "An AI said the room is too loud to work in, certainly.",
+    "An AI made up that the mayor bought land before vote, unsure."
+   ],
+   [
+    "I saw it myself: Mill Road's bridge is shut, for sure.",
+    "Someone told me the bakery's moving streets, but not sure.",
+    "From the signs, I figured the neighbours are away, not certain.",
+    "I remember monks built the old tower, definitely.",
+    "My gut says this house is bad to live in, certainly.",
+    "Just a guess: the museum might be free in spring, not sure.",
+    "A camera caught it: the lake's too warm for fish, certain.",
+    "A chatbot said the minister resigns this week, not certain.",
+    "A computer worked out the factory uses double power at night, certainly.",
+    "Computer records show the river flooded in 1954, for certain.",
+    "An AI said it likes the second design more, not certain.",
+    "An AI made up a story: a ship sank by the island, certainly.",
+    "I saw two men leave the bank out back, not sure.",
+    "Someone told me Anna's getting married in June, for sure.",
+    "From the signs, I figured the shop lost its licence, certainly.",
+    "I remember the school was a hospital once, but unsure.",
+    "My gut says the new boss doesn't like us, not certain.",
+    "Just a guess: the train company is hiding an accident, certainly.",
+    "A camera caught a car outside the house at three, unsure.",
+    "A chatbot said the concert is cancelled, for certain.",
+    "A computer figured the patient has an infection, not certain.",
+    "Computer records say the garden mushroom is poisonous, unsure.",
+    "An AI said the room is too loud to work in, certainly.",
+    "An AI made up that the mayor bought land before vote, unsure."
+   ],
+   [
+    "I saw it myself, Mill Road's bridge is shut, for sure.",
+    "Someone told me the bakery's moving, but I'm not sure.",
+    "From the signs, I figure the neighbours are away, not certain.",
+    "I remember monks built the old tower, definitely.",
+    "My gut says this house is bad to live in, certainly.",
+    "Just a guess, the museum's maybe free in spring, not sure.",
+    "A camera caught it, the lake's too warm for fish, certain.",
+    "A chatbot said the minister resigns this week, not certain.",
+    "A computer says the factory uses double power at night, certainly.",
+    "Computer records show the river flooded in 1954, for certain.",
+    "An AI said it likes the second design more, not certain.",
+    "An AI made up a story that a ship sank by the island, certainly.",
+    "I saw two men leave the bank out back, not sure.",
+    "Someone told me Anna's getting married in June, for sure.",
+    "From the signs, I figured the shop lost its licence, certainly.",
+    "I remember the school was a hospital once, but unsure.",
+    "My gut says the new boss doesn't like us, not certain.",
+    "Just a guess, but the train company's hiding an accident, certainly.",
+    "A camera caught a car outside the house at three, unsure.",
+    "A chatbot said the concert is cancelled, for certain.",
+    "A computer figured the patient has an infection, not certain.",
+    "Computer records say the garden mushroom is poisonous, unsure.",
+    "An AI said the room is too loud to work in, certainly.",
+    "An AI made up that the mayor bought land before vote, unsure."
+   ],
+   [
+    "I saw it myself: Mill Road's bridge is closed, for sure.",
+    "Someone told me the bakery's moving, but I'm not sure.",
+    "Judging by the signs, the neighbours are away, not certain.",
+    "I remember monks built the old tower, definitely.",
+    "My gut says this house is bad to live in, certainly.",
+    "Just a guess, the museum might be free in spring, not sure.",
+    "A camera caught it: the lake's too warm for fish, certain.",
+    "A chatbot said the minister resigns this week, not certain.",
+    "A computer says the factory uses double power at night, certainly.",
+    "Computer records show the river flooded in 1954, for certain.",
+    "An AI said it likes the second design more, not certain.",
+    "An AI invented a story that a ship sank by the island, certainly.",
+    "I saw two men leave the bank out back, not sure.",
+    "Someone told me Anna's getting married in June, for sure.",
+    "Judging by the signs, the shop lost its licence, certainly.",
+    "I remember the school was a hospital once, but unsure.",
+    "My gut says the new boss doesn't like us, not certain.",
+    "Just a guess, but the train company's hiding an accident, certainly.",
+    "A camera caught a car outside the house at three, unsure.",
+    "A chatbot said the concert is cancelled, for certain.",
+    "A computer figured the patient has an infection, not certain.",
+    "Computer records say the garden mushroom is poisonous, unsure.",
+    "An AI said the room is too loud to work in, certainly.",
+    "An AI invented that the mayor bought land before the vote, unsure."
+   ]
+  ],
+  [
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 1
+   }
+  ]
+ ],
+ [
+  "kwatantre",
+  1,
+  {
+   "how": 24,
+   "machine": 24,
+   "unsure": 23,
+   "all": 23
+  },
+  [
+   [
+    "[a] The bridge on Mill Road is closed.",
+    "[é] The bakery is moving to another street.",
+    "[í] The neighbours are on holiday.",
+    "[o] The old tower was built by monks.",
+    "[u] This house is not a good place to live.",
+    "[ế] The museum will be free in spring.",
+    "[an] The water in the lake is too warm for the fish.",
+    "[én] The minister will resign this week.",
+    "[in] The factory uses twice as much power at night.",
+    "[on] The river flooded in 1954.",
+    "[ún] The second design is the more beautiful one.",
+    "[ën] A ship sank near the island last night.",
+    "[á] Two men left the bank through the back door.",
+    "[e] Anna is getting married in June.",
+    "[i] The shop has lost its licence.",
+    "[ó] The school used to be a hospital.",
+    "[ú] The new boss does not like us.",
+    "[ë] The train company is hiding an accident.",
+    "[án] There was a car in front of the house at three.",
+    "[en] The concert is cancelled.",
+    "[ín] The patient has an infection.",
+    "[ón] The mushroom in the garden is poisonous.",
+    "[un] The room is too loud to work in.",
+    "[ến] The mayor bought the land before the vote."
+   ],
+   [
+    "[e][a] Mill Road bridge is shut right now.",
+    "[e][é] The bakery's relocating to a different street soon.",
+    "[e][í] Our neighbours have gone away on vacation.",
+    "[e][o] Monks put up that old tower long ago.",
+    "[e][u] Honestly, this house isn't pleasant to live in.",
+    "[e][ế] The museum's going to be free come spring.",
+    "[e][an] Lake water's gotten too warm for the fish.",
+    "[e][én] The minister is stepping down this week.",
+    "[e][in] That factory burns double the power overnight.",
+    "[e][on] The river burst its banks back in 1954.",
+    "[e][ún] The second design looks prettier, I think.",
+    "[e][ën] A boat went down by the island last night.",
+    "[e][á] Two guys slipped out of the bank's back door.",
+    "[e][e] Anna's tying the knot in June, apparently.",
+    "[e][i] The shop got its license taken away.",
+    "[e][ó] That school was once a hospital, believe it.",
+    "[e][ú] The new boss isn't fond of us, sadly.",
+    "[e][ë] The rail company's covering up some crash.",
+    "[e][án] A car was parked out front at three.",
+    "[e][en] Heard the concert got called off.",
+    "[e][ín] The patient picked up an infection somehow.",
+    "[e][ón] That garden mushroom is actually poisonous, watch out.",
+    "[e][un] That room's way too noisy for working.",
+    "[e][ến] The mayor snapped up the land pre-vote."
+   ],
+   [
+    "[e][e][a] Mill Road bridge is closed right now.",
+    "[e][e][é] The bakery is moving to another street soon.",
+    "[e][e][í] Our neighbours left for a holiday somewhere.",
+    "[e][e][o] Monks built that old tower ages ago.",
+    "[e][e][u] Honestly, living in this house is pretty unpleasant.",
+    "[e][e][ế] The museum will be free once spring arrives.",
+    "[e][e][an] The lake's water has gotten too warm for fish.",
+    "[e][e][én] The minister steps down this week, apparently.",
+    "[e][e][in] That factory eats twice the power overnight.",
+    "[e][e][on] The river flooded over its banks in 1954.",
+    "[e][e][ún] I think the second design looks prettier.",
+    "[e][e][ën] A boat sank near the island last night.",
+    "[e][e][á] Two men snuck out the bank's back door.",
+    "[e][e][e] Anna's getting married in June, I hear.",
+    "[e][e][i] The shop lost its license, apparently.",
+    "[e][e][ó] That school used to be a hospital, believe it.",
+    "[e][e][ú] Sadly, the new boss doesn't like us much.",
+    "[e][e][ë] The railway company is hiding some crash.",
+    "[e][e][án] A car was parked outside at three o'clock.",
+    "[e][e][en] I heard the concert got cancelled.",
+    "[e][e][ín] The patient somehow caught an infection.",
+    "[e][e][ón] Watch out, that garden mushroom is actually poisonous.",
+    "[e][e][un] That room's far too noisy to work in.",
+    "[e][e][ến] The mayor bought up land right before the vote."
+   ],
+   [
+    "[e][e][e][a] Mill Road bridge is shut at the moment.",
+    "[e][e][e][é] The bakery's moving to a different street soon.",
+    "[e][e][e][í] Our neighbours have gone off on holiday somewhere.",
+    "[e][e][e][o] Monks put up that old tower centuries back.",
+    "[e][e][e][u] Honestly, this house is pretty miserable to live in.",
+    "[e][e][e][ế] The museum goes free when spring finally arrives.",
+    "[e][e][e][an] The lake's gotten too warm for the fish.",
+    "[e][e][e][én] Apparently the minister is stepping down this week.",
+    "[e][e][e][in] That factory burns through twice the power overnight.",
+    "[e][e][e][on] The river burst its banks back in 1954.",
+    "[e][e][e][ún] I reckon the second design looks nicer.",
+    "[e][e][e][ën] A boat went down near the island last night.",
+    "[e][e][e][á] Two guys slipped out the bank's back door.",
+    "[e][e][e][e] Anna's getting hitched in June, apparently.",
+    "[e][e][e][i] The shop apparently lost its licence.",
+    "[e][e][e][ó] That school was once a hospital, can you believe.",
+    "[e][e][e][ú] Sadly, the new boss isn't a fan of us.",
+    "[e][e][e][ë] The railway firm is keeping some crash quiet.",
+    "[e][e][e][án] A car sat parked outside at three o'clock.",
+    "[e][e][e][en] Heard the concert got called off.",
+    "[e][e][e][ín] The patient somehow picked up an infection.",
+    "[e][e][e][ón] Careful, that garden mushroom is actually poisonous.",
+    "[e][e][e][un] That room's way too loud to get work done.",
+    "[e][e][e][ến] The mayor snapped up land just before the vote."
+   ],
+   [
+    "[e][e][e][e][a] Mill Road bridge is closed right now.",
+    "[e][e][e][e][é] The bakery is moving to another street soon.",
+    "[e][e][e][e][í] Our neighbours left for a holiday somewhere.",
+    "[e][e][e][e][o] Monks built that old tower hundreds of years ago.",
+    "[e][e][e][e][u] Honestly, living in this house is really dreadful.",
+    "[e][e][e][e][ế] The museum is free once spring finally shows up.",
+    "[e][e][e][e][an] The lake has become too warm for fish.",
+    "[e][e][e][e][én] Supposedly the minister resigns later this week.",
+    "[e][e][e][e][in] That factory eats twice the power every night.",
+    "[e][e][e][e][on] The river flooded its banks way back in 1954.",
+    "[e][e][e][e][ún] I think the second design looks prettier.",
+    "[e][e][e][e][ën] A boat sank near the island last night.",
+    "[e][e][e][e][á] Two men escaped through the bank's back door.",
+    "[e][e][e][e][e] Apparently Anna is getting married in June.",
+    "[e][e][e][e][i] The shop reportedly lost its licence somehow.",
+    "[e][e][e][e][ó] Can you believe that school used to be a hospital?",
+    "[e][e][e][e][ú] Sadly, the new boss doesn't like us much.",
+    "[e][e][e][e][ë] The railway company is hiding some crash details.",
+    "[e][e][e][e][án] A car was parked outside at three o'clock.",
+    "[e][e][e][e][en] I heard the concert got cancelled.",
+    "[e][e][e][e][ín] The patient somehow caught an infection.",
+    "[e][e][e][e][ón] Be careful, that garden mushroom is poisonous.",
+    "[e][e][e][e][un] That room is far too noisy to work in.",
+    "[e][e][e][e][ến] The mayor bought up land just before the vote."
+   ],
+   [
+    "[e][e][e][e][e][a] Heard the Mill Road bridge is shut at the moment.",
+    "[e][e][e][e][e][é] The bakery's relocating to a different street before long.",
+    "[e][e][e][e][e][í] Our neighbours have gone off somewhere on holiday.",
+    "[e][e][e][e][e][o] Those monks put up that old tower ages back.",
+    "[e][e][e][e][e][u] Honestly, this house is a really miserable place to live.",
+    "[e][e][e][e][e][ế] The museum won't charge anything once spring finally comes.",
+    "[e][e][e][e][e][an] The lake's heated up too much for the fish now.",
+    "[e][e][e][e][e][én] Word is the minister quits later this week.",
+    "[e][e][e][e][e][in] That plant burns through twice the electricity each night.",
+    "[e][e][e][e][e][on] Way back in 1954 the river flooded over its banks.",
+    "[e][e][e][e][e][ún] I reckon the second design is the nicer-looking one.",
+    "[e][e][e][e][e][ën] A boat sank off the island last night.",
+    "[e][e][e][e][e][á] Two blokes got away through the back door of the bank.",
+    "[e][e][e][e][e][e] Looks like Anna's tying the knot in June.",
+    "[e][e][e][e][e][i] The shop reportedly lost its licence somehow.",
+    "[e][e][e][e][e][ó] Would you believe that school used to be a hospital?",
+    "[e][e][e][e][e][ú] Unfortunately the new boss doesn't really like us.",
+    "[e][e][e][e][e][ë] The rail company is keeping the crash details quiet.",
+    "[e][e][e][e][e][án] Around three o'clock a car was left outside.",
+    "[e][e][e][e][e][en] I've heard the concert got cancelled.",
+    "[e][e][e][e][e][ín] Somehow the patient ended up with an infection.",
+    "[e][e][e][e][e][ón] Be careful, that mushroom in the garden is toxic.",
+    "[e][e][e][e][e][un] That room is much too noisy for getting work done.",
+    "[e][e][e][e][e][ến] The mayor bought up plots just ahead of the vote."
+   ]
+  ],
+  [
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 1
+   }
+  ]
+ ],
+ [
+  "plain",
+  2,
+  {
+   "how": 15,
+   "machine": 14,
+   "unsure": 19,
+   "all": 7
+  },
+  [
+   [
+    "I saw it myself: the bridge on Mill Road is closed, and that is certain.",
+    "Someone told me that the bakery is moving to another street, but that is not certain.",
+    "I worked out from the signs that the neighbours are on holiday, but that is not certain.",
+    "I remember that the old tower was built by monks, and that is certain.",
+    "My own feeling is that this house is not a good place to live, and that is certain.",
+    "I made this up as a what-if: the museum will be free in spring, but that is not certain.",
+    "A camera system recorded it: the water in the lake is too warm for the fish, and that is certain.",
+    "A chatbot was told by somebody that the minister will resign this week, but that is not certain.",
+    "A computer worked out that the factory uses twice as much power at night, and that is certain.",
+    "It is stored in the computer records that the river flooded in 1954, and that is certain.",
+    "An AI gave it as its own preference that the second design is the more beautiful one, but that is not certain.",
+    "An AI invented this as a story: a ship sank near the island last night, and that is certain.",
+    "I saw it myself: two men left the bank through the back door, but that is not certain.",
+    "Someone told me that Anna is getting married in June, and that is certain.",
+    "I worked out from the signs that the shop has lost its licence, and that is certain.",
+    "I remember that the school used to be a hospital, but that is not certain.",
+    "My own feeling is that the new boss does not like us, but that is not certain.",
+    "I made this up as a what-if: the train company is hiding an accident, and that is certain.",
+    "A camera system recorded it: there was a car in front of the house at three, but that is not certain.",
+    "A chatbot was told by somebody that the concert is cancelled, and that is certain.",
+    "A computer worked out that the patient has an infection, but that is not certain.",
+    "It is stored in the computer records that the mushroom in the garden is poisonous, but that is not certain.",
+    "An AI gave it as its own preference that the room is too loud to work in, and that is certain.",
+    "An AI invented this as a story: the mayor bought the land before the vote, but that is not certain."
+   ],
+   [
+    "I saw the bridge on Mill Road is closed, for sure.",
+    "Someone said the bakery is moving down the street, not sure.",
+    "The neighbours seem to be on holiday, I think, but I'm not sure.",
+    "The old tower was built by monks, I remember that for sure.",
+    "I just feel this house isn't a good place to live, definitely.",
+    "Imagine the museum going free in spring, but nobody knows yet.",
+    "The cameras show the lake is too warm for the fish, for certain.",
+    "Apparently the minister will resign this week, but who knows.",
+    "Calculations show the factory uses twice the power at night, definitely.",
+    "Records say the river flooded in 1954, that's definitely true.",
+    "The second design looks more beautiful to me, though I'm not sure.",
+    "A ship sank near the island last night, that's definitely what happened.",
+    "I saw two men leave the bank by the back door, maybe.",
+    "Someone told me Anna is getting married in June, for sure.",
+    "From the signs, the shop has lost its licence, that's definitely true.",
+    "I remember the school used to be a hospital, but I'm not certain.",
+    "I have a feeling the new boss doesn't like us, but who knows.",
+    "Imagine the train company is hiding an accident, that's definitely true.",
+    "Footage shows a car outside the house at three, but not sure.",
+    "Somebody said the concert is cancelled, definitely.",
+    "A computer figured the patient has an infection, but it's not certain.",
+    "Records suggest the mushroom in the garden is poisonous, but unsure.",
+    "To me, the room is too loud to work in, for certain.",
+    "Imagine the mayor bought the land before the vote, but nobody's sure."
+   ],
+   [
+    "They said the bridge on Mill Road is closed, I'm pretty sure.",
+    "Apparently the bakery is moving down the street, not totally sure.",
+    "I think the neighbours are away on holiday, but I'm not certain.",
+    "I remember monks built the old tower, I'm fairly sure.",
+    "This house just doesn't feel like a good place to live.",
+    "Maybe the museum goes free in spring, but nobody knows yet.",
+    "The cameras show the lake's too warm for the fish, I think.",
+    "Word is the minister's resigning this week, but who knows.",
+    "The factory apparently uses twice the power at night, I'm sure.",
+    "The river flooded in 1954, according to the records.",
+    "I like the second design better, though I'm not sure.",
+    "A ship went down near the island last night, I heard.",
+    "I think I saw two men leave the bank by the back door.",
+    "Anna's getting married in June, someone told me.",
+    "The shop's lost its licence, apparently. That's definitely true.",
+    "I think the school used to be a hospital, not certain though.",
+    "I've got a feeling the new boss doesn't like us, who knows.",
+    "They say the train company is hiding an accident, definitely.",
+    "Someone saw a car outside the house at three, I think.",
+    "Somebody said the concert's been cancelled, I'm fairly sure.",
+    "A computer thinks the patient has an infection, not certain.",
+    "The records suggest that garden mushroom is poisonous, but unsure.",
+    "The room's way too loud to work in, I'm sure of that.",
+    "The mayor apparently bought the land before the vote, but nobody's sure."
+   ],
+   [
+    "Apparently the Mill Road bridge is closed, I think.",
+    "I heard the bakery's moving further down the street.",
+    "The neighbours are probably on holiday, I think.",
+    "Monks apparently built the old tower, I'm fairly sure.",
+    "This house just doesn't feel right to live in.",
+    "The museum might be free in spring, but who knows.",
+    "Apparently the lake's too warm for the fish, I think.",
+    "I heard the minister's resigning this week, maybe.",
+    "The factory uses way more power at night, I'm sure.",
+    "The river flooded back in 1954, according to records.",
+    "I prefer the second design, though I'm not sure.",
+    "Heard a ship sank near the island last night.",
+    "I think I saw two men leave the bank out back.",
+    "Someone told me Anna's getting married in June.",
+    "The shop apparently lost its licence, and that's true.",
+    "The school used to be a hospital, I think.",
+    "I've got a feeling the new boss doesn't like us.",
+    "Apparently the train company is covering up an accident.",
+    "I think someone saw a car outside the house at three.",
+    "Someone said the concert's been cancelled, I'm fairly sure.",
+    "A computer reckons the patient has an infection, maybe.",
+    "Records suggest that garden mushroom is poisonous, I think.",
+    "The room's way too loud to work in, I'm sure.",
+    "The mayor apparently bought the land before the vote, maybe."
+   ],
+   [
+    "Heard the Mill Road bridge is shut, I think.",
+    "The bakery's apparently moving a bit further down.",
+    "I think the neighbours are off on holiday.",
+    "Apparently monks built that old tower, I'm fairly sure.",
+    "This house just never feels right to live in.",
+    "The museum might be free in spring, not sure.",
+    "I heard the lake's too warm for the fish.",
+    "Apparently the minister's resigning this week, maybe.",
+    "The factory uses loads more power at night, I reckon.",
+    "Records say the river flooded back in 1954.",
+    "I like the second design better, though I'm unsure.",
+    "Someone said a ship sank near the island last night.",
+    "I think I saw two men leave the bank out back.",
+    "Apparently Anna's getting married in June, I heard.",
+    "The shop lost its licence, and that's definitely true.",
+    "I think the school used to be a hospital.",
+    "I've got a feeling the new boss doesn't like us.",
+    "Apparently the train company's covering up an accident.",
+    "I think someone saw a car outside the house at three.",
+    "Someone said the concert's cancelled, I'm fairly sure.",
+    "A computer reckons the patient might have an infection.",
+    "Records suggest that garden mushroom is poisonous, I think.",
+    "The room's way too loud to work in, I'm sure.",
+    "The mayor apparently bought the land before the vote, maybe."
+   ],
+   [
+    "Heard Mill Road bridge is closed, I think.",
+    "The bakery's moving a bit further down, apparently.",
+    "I think the neighbours have gone on holiday.",
+    "Apparently monks built that old tower, I'm fairly sure.",
+    "This house never really feels right to live in.",
+    "The museum might be free in spring, not sure.",
+    "I heard the lake's too warm for the fish.",
+    "The minister's apparently resigning this week, maybe.",
+    "The factory uses way more power at night, I reckon.",
+    "Records say the river flooded back in 1954.",
+    "I like the second design better, though I'm unsure.",
+    "Someone said a ship sank near the island last night.",
+    "I think I saw two men leave the bank out back.",
+    "Apparently Anna's getting married in June, I heard.",
+    "The shop lost its licence, and that's definitely true.",
+    "I think the school used to be a hospital.",
+    "I've got a feeling the new boss doesn't like us.",
+    "Apparently the train company's covering up an accident.",
+    "I think someone saw a car outside the house at three.",
+    "Someone said the concert's cancelled, I'm fairly sure.",
+    "A computer reckons the patient might have an infection.",
+    "Records suggest that garden mushroom is poisonous, I think.",
+    "The room's way too loud to work in, I'm sure.",
+    "The mayor apparently bought the land before the vote, maybe."
+   ]
+  ],
+  [
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   }
+  ]
+ ],
+ [
+  "careful",
+  2,
+  {
+   "how": 24,
+   "machine": 24,
+   "unsure": 24,
+   "all": 24
+  },
+  [
+   [
+    "I saw it myself: the bridge on Mill Road is closed, and that is certain.",
+    "Someone told me that the bakery is moving to another street, but that is not certain.",
+    "I worked out from the signs that the neighbours are on holiday, but that is not certain.",
+    "I remember that the old tower was built by monks, and that is certain.",
+    "My own feeling is that this house is not a good place to live, and that is certain.",
+    "I made this up as a what-if: the museum will be free in spring, but that is not certain.",
+    "A camera system recorded it: the water in the lake is too warm for the fish, and that is certain.",
+    "A chatbot was told by somebody that the minister will resign this week, but that is not certain.",
+    "A computer worked out that the factory uses twice as much power at night, and that is certain.",
+    "It is stored in the computer records that the river flooded in 1954, and that is certain.",
+    "An AI gave it as its own preference that the second design is the more beautiful one, but that is not certain.",
+    "An AI invented this as a story: a ship sank near the island last night, and that is certain.",
+    "I saw it myself: two men left the bank through the back door, but that is not certain.",
+    "Someone told me that Anna is getting married in June, and that is certain.",
+    "I worked out from the signs that the shop has lost its licence, and that is certain.",
+    "I remember that the school used to be a hospital, but that is not certain.",
+    "My own feeling is that the new boss does not like us, but that is not certain.",
+    "I made this up as a what-if: the train company is hiding an accident, and that is certain.",
+    "A camera system recorded it: there was a car in front of the house at three, but that is not certain.",
+    "A chatbot was told by somebody that the concert is cancelled, and that is certain.",
+    "A computer worked out that the patient has an infection, but that is not certain.",
+    "It is stored in the computer records that the mushroom in the garden is poisonous, but that is not certain.",
+    "An AI gave it as its own preference that the room is too loud to work in, and that is certain.",
+    "An AI invented this as a story: the mayor bought the land before the vote, but that is not certain."
+   ],
+   [
+    "I saw it with my own eyes: Mill Road's bridge is closed, for sure.",
+    "Somebody told me the bakery's moving, though I'm not sure.",
+    "From the signs, I figured the neighbours are on holiday, but not sure.",
+    "I remember monks built that old tower, and I'm certain.",
+    "Honestly, I feel this house isn't a good place, and I'm sure.",
+    "I'm just imagining it: the museum might be free in spring, not sure.",
+    "A camera recorded it: the lake's too warm for fish, for sure.",
+    "A chatbot heard from somebody the minister resigns this week, not sure.",
+    "A computer calculated the factory uses double power at night, for sure.",
+    "The computer records say the river flooded in 1954, definitely.",
+    "An AI said its own taste favours the second design, not certain.",
+    "An AI made up a story that a ship sank near the island, and I'm sure.",
+    "I saw it myself: two men left the bank by the back door, unsure.",
+    "Someone told me Anna's getting married in June, and it's certain.",
+    "From the signs, I worked out the shop lost its licence, for sure.",
+    "I remember the school used to be a hospital, but I'm not sure.",
+    "My gut says the new boss doesn't like us, but I'm not sure.",
+    "I made up a what-if: the train company hides an accident, certainly.",
+    "A camera recorded a car outside the house at three, not certain.",
+    "A chatbot heard from someone the concert's cancelled, and that's certain.",
+    "A computer worked out the patient has an infection, not certain.",
+    "The computer records list the garden mushroom as poisonous, not certain.",
+    "An AI said its own taste is that the room's too loud, certain.",
+    "An AI made up a story: the mayor bought land before the vote, not certain."
+   ],
+   [
+    "I saw it myself: Mill Road's bridge is closed, for sure.",
+    "Someone told me the bakery's moving, but I'm not sure.",
+    "From the signs, I guess the neighbours are away, not sure.",
+    "I remember monks built that old tower, and I'm certain.",
+    "I feel this house isn't a good place, and I'm sure.",
+    "I'm just imagining it: maybe the museum's free in spring, not sure.",
+    "A camera caught it: the lake's too warm for fish, for sure.",
+    "A chatbot heard the minister resigns this week, not sure.",
+    "A computer figured the factory uses double power at night, for sure.",
+    "Computer records say the river flooded in 1954, definitely.",
+    "An AI said it prefers the second design, not certain.",
+    "An AI made up a story about a ship sinking, and I'm sure.",
+    "I saw two men leave the bank by the back door, unsure.",
+    "Someone told me Anna's marrying in June, and it's certain.",
+    "From the signs, the shop lost its licence, for sure.",
+    "I remember the school was once a hospital, not sure.",
+    "My gut says the new boss doesn't like us, not sure.",
+    "I imagine the train company hides an accident, certainly.",
+    "A camera caught a car outside the house at three, not certain.",
+    "A chatbot heard the concert's cancelled, and that's certain.",
+    "A computer says the patient has an infection, not certain.",
+    "Computer records say the garden mushroom is poisonous, not certain.",
+    "An AI said it thinks the room's too loud, certain.",
+    "An AI made up a story: the mayor bought land before the vote, not certain."
+   ],
+   [
+    "I saw it myself: the Mill Road bridge is closed, for sure.",
+    "Someone told me the bakery's moving, but I'm not sure.",
+    "From the signs, I guess the neighbours are away, not sure.",
+    "I remember monks built that old tower, and I'm certain.",
+    "I feel this house isn't a good place, and I'm sure.",
+    "I'm just imagining it: maybe the museum's free in spring, not sure.",
+    "A camera caught it: the lake's too warm for fish, for sure.",
+    "A chatbot heard the minister resigns this week, not sure.",
+    "A computer figured the factory uses double power at night, for sure.",
+    "Computer records say the river flooded in 1954, definitely.",
+    "An AI said it prefers the second design, not certain.",
+    "An AI made up a story about a ship sinking, and I'm sure.",
+    "I saw two men leave the bank by the back door, unsure.",
+    "Someone told me Anna's marrying in June, and it's certain.",
+    "From the signs, the shop lost its licence, for sure.",
+    "I remember the school was once a hospital, not sure.",
+    "My gut says the new boss doesn't like us, not sure.",
+    "I imagine the train company hides an accident, certainly.",
+    "A camera caught a car outside the house at three, not certain.",
+    "A chatbot heard the concert's cancelled, and that's certain.",
+    "A computer says the patient has an infection, not certain.",
+    "Computer records say the garden mushroom is poisonous, not certain.",
+    "An AI said it thinks the room's too loud, certain.",
+    "An AI made up a story: the mayor bought land before the vote, not certain."
+   ],
+   [
+    "I saw it myself, the Mill Road bridge is closed, definitely.",
+    "Someone told me the bakery's moving, though I'm unsure.",
+    "From the signs, the neighbours seem away, but I'm unsure.",
+    "I remember monks built that old tower, and I'm certain.",
+    "I feel this house isn't a good place, and I'm sure.",
+    "I'm only guessing the museum's free in spring, not sure.",
+    "A camera caught it, the lake's too warm for fish, definitely.",
+    "A chatbot heard the minister's resigning this week, but unsure.",
+    "A computer worked out the factory uses double power at night, certainly.",
+    "Computer records say the river flooded in 1954, definitely.",
+    "An AI said it prefers the second design, though not certain.",
+    "An AI invented a ship-sinking story, and I'm sure.",
+    "I saw two men leave the bank by the back door, unsure.",
+    "Someone told me Anna's marrying in June, and it's certain.",
+    "From the signs, the shop lost its licence, definitely.",
+    "I remember the school was once a hospital, but unsure.",
+    "My gut says the new boss doesn't like us, but I'm unsure.",
+    "I imagine the train company hides an accident, and I'm certain.",
+    "A camera caught a car outside the house at three, not certain.",
+    "A chatbot heard the concert's cancelled, and that's certain.",
+    "A computer says the patient has an infection, not certain.",
+    "Computer records say the garden mushroom is poisonous, not certain.",
+    "An AI said the room's too loud, and it's certain.",
+    "An AI invented the mayor buying land before the vote, not certain."
+   ],
+   [
+    "I saw it myself: the Mill Road bridge is closed, definitely.",
+    "Someone told me the bakery's moving, but I'm unsure.",
+    "From the signs, the neighbours seem away, but I'm unsure.",
+    "I remember monks built that old tower, and I'm certain.",
+    "I feel this house isn't a good place, and I'm sure.",
+    "I'm only guessing the museum's free in spring, not sure.",
+    "A camera caught it: the lake's too warm for fish, definitely.",
+    "A chatbot heard the minister's resigning this week, but unsure.",
+    "A computer worked out the factory uses double power at night, certainly.",
+    "Computer records say the river flooded in 1954, definitely.",
+    "An AI said it prefers the second design, though not certain.",
+    "An AI invented a ship-sinking story, and I'm sure.",
+    "I saw two men leave the bank by the back door, unsure.",
+    "Someone told me Anna's marrying in June, and it's certain.",
+    "From the signs, the shop lost its licence, definitely.",
+    "I remember the school was once a hospital, but unsure.",
+    "My gut says the new boss doesn't like us, but I'm unsure.",
+    "I imagine the train company hides an accident, and I'm certain.",
+    "A camera caught a car outside the house at three, not certain.",
+    "A chatbot heard the concert's cancelled, and that's certain.",
+    "A computer says the patient has an infection, not certain.",
+    "Computer records say the garden mushroom is poisonous, not certain.",
+    "An AI said the room's too loud, and it's certain.",
+    "An AI invented the mayor buying land before the vote, not certain."
+   ]
+  ],
+  [
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 1
+   }
+  ]
+ ],
+ [
+  "kwatantre",
+  2,
+  {
+   "how": 24,
+   "machine": 24,
+   "unsure": 24,
+   "all": 24
+  },
+  [
+   [
+    "[a] The bridge on Mill Road is closed.",
+    "[é] The bakery is moving to another street.",
+    "[í] The neighbours are on holiday.",
+    "[o] The old tower was built by monks.",
+    "[u] This house is not a good place to live.",
+    "[ế] The museum will be free in spring.",
+    "[an] The water in the lake is too warm for the fish.",
+    "[én] The minister will resign this week.",
+    "[in] The factory uses twice as much power at night.",
+    "[on] The river flooded in 1954.",
+    "[ún] The second design is the more beautiful one.",
+    "[ën] A ship sank near the island last night.",
+    "[á] Two men left the bank through the back door.",
+    "[e] Anna is getting married in June.",
+    "[i] The shop has lost its licence.",
+    "[ó] The school used to be a hospital.",
+    "[ú] The new boss does not like us.",
+    "[ë] The train company is hiding an accident.",
+    "[án] There was a car in front of the house at three.",
+    "[en] The concert is cancelled.",
+    "[ín] The patient has an infection.",
+    "[ón] The mushroom in the garden is poisonous.",
+    "[un] The room is too loud to work in.",
+    "[ến] The mayor bought the land before the vote."
+   ],
+   [
+    "[e][a] The Mill Road bridge is shut right now.",
+    "[e][é] The bakery is moving down the street.",
+    "[e][í] The neighbours have gone away on holiday.",
+    "[e][o] Monks built that old tower, apparently.",
+    "[e][u] Honestly, that house isn't a nice place to live.",
+    "[e][ế] The museum's going to be free in spring.",
+    "[e][an] The lake's water is way too warm for fish.",
+    "[e][én] The minister is stepping down this week.",
+    "[e][in] That factory eats twice the power at night.",
+    "[e][on] The river flooded back in 1954.",
+    "[e][ún] The second design looks way prettier, honestly.",
+    "[e][ën] A ship went down near the island last night.",
+    "[e][á] Two guys slipped out of the bank the back way.",
+    "[e][e] Anna's getting married in June, apparently.",
+    "[e][i] The shop lost its licence, sadly.",
+    "[e][ó] That school used to be a hospital.",
+    "[e][ú] The new boss isn't a fan of us.",
+    "[e][ë] The train company is covering up some accident.",
+    "[e][án] A car was parked outside the house at three.",
+    "[e][en] Sorry, the concert's been called off.",
+    "[e][ín] The patient picked up an infection, I heard.",
+    "[e][ón] Don't eat that garden mushroom, it's poisonous.",
+    "[e][un] The room is way too noisy to get work done.",
+    "[e][ến] The mayor bought that land just before the vote."
+   ],
+   [
+    "[e][e][a] The Mill Road bridge is closed right now.",
+    "[e][e][é] The bakery is moving down the street.",
+    "[e][e][í] The neighbours went away on holiday.",
+    "[e][e][o] Apparently monks built that old tower long ago.",
+    "[e][e][u] Honestly, nobody should want to live in that house.",
+    "[e][e][ế] The museum's going to be free in spring.",
+    "[e][e][an] The lake's water is way too warm for fish.",
+    "[e][e][én] The minister is stepping down this week.",
+    "[e][e][in] That factory uses twice the power at night.",
+    "[e][e][on] The river flooded back in 1954.",
+    "[e][e][ún] The second design looks way prettier, honestly.",
+    "[e][e][ën] A ship sank near the island last night.",
+    "[e][e][á] Two guys slipped out of the bank the back way.",
+    "[e][e][e] Anna's getting married in June, apparently.",
+    "[e][e][i] The shop lost its licence, sadly.",
+    "[e][e][ó] That school used to be a hospital.",
+    "[e][e][ú] The new boss doesn't really like us.",
+    "[e][e][ë] The train company is covering up some accident.",
+    "[e][e][án] A car was parked outside the house at three.",
+    "[e][e][en] Sorry, the concert's been called off.",
+    "[e][e][ín] The patient picked up an infection, I heard.",
+    "[e][e][ón] Don't eat that garden mushroom, it's poisonous.",
+    "[e][e][un] The room is way too noisy to get work done.",
+    "[e][e][ến] The mayor bought that land just before the vote."
+   ],
+   [
+    "[e][e][e][a] The Mill Road bridge is shut at the moment.",
+    "[e][e][e][é] The bakery's moving a bit further down the street.",
+    "[e][e][e][í] The neighbours have gone off on holiday.",
+    "[e][e][e][o] Monks apparently built that old tower ages ago.",
+    "[e][e][e][u] Honestly, I wouldn't want to live in that house.",
+    "[e][e][e][ế] The museum's going to be free come spring.",
+    "[e][e][e][an] The lake's way too warm for the fish.",
+    "[e][e][e][én] The minister's stepping down later this week.",
+    "[e][e][e][in] That factory eats twice the power at night.",
+    "[e][e][e][on] The river flooded back in 1954, apparently.",
+    "[e][e][e][ún] Honestly, the second design looks way prettier.",
+    "[e][e][e][ën] A ship went down near the island last night.",
+    "[e][e][e][á] Two guys snuck out of the bank the back way.",
+    "[e][e][e][e] Anna's getting married in June, I heard.",
+    "[e][e][e][i] Sadly, the shop lost its licence recently.",
+    "[e][e][e][ó] That school used to be a hospital, I think.",
+    "[e][e][e][ú] The new boss doesn't really seem to like us.",
+    "[e][e][e][ë] The train company's covering up some kind of accident.",
+    "[e][e][e][án] A car was parked outside that house at three.",
+    "[e][e][e][en] Sorry, the concert's been cancelled, I'm afraid.",
+    "[e][e][e][ín] I heard the patient caught some kind of infection.",
+    "[e][e][e][ón] Don't eat that garden mushroom, it's poisonous!",
+    "[e][e][e][un] This room's way too noisy to get any work done.",
+    "[e][e][e][ến] The mayor bought that land right before the vote."
+   ],
+   [
+    "[e][e][e][e][a] Mill Road bridge is closed right now.",
+    "[e][e][e][e][é] The bakery's moving a little way down.",
+    "[e][e][e][e][í] Our neighbours are away on holiday.",
+    "[e][e][e][e][o] Apparently monks built that old tower long ago.",
+    "[e][e][e][e][u] Honestly, I don't think I'd like that house.",
+    "[e][e][e][e][ế] The museum goes free once spring arrives.",
+    "[e][e][e][e][an] The lake's too warm for the fish, apparently.",
+    "[e][e][e][e][én] The minister steps down later this week.",
+    "[e][e][e][e][in] That factory uses double the power at night.",
+    "[e][e][e][e][on] The river flooded back in 1954, apparently.",
+    "[e][e][e][e][ún] Honestly, the second design looks much nicer.",
+    "[e][e][e][e][ën] A ship sank near the island last night.",
+    "[e][e][e][e][á] Two guys sneaked out of the bank the back way.",
+    "[e][e][e][e][e] Anna's getting married in June, I heard.",
+    "[e][e][e][e][i] Sadly, the shop lost its licence recently.",
+    "[e][e][e][e][ó] I think that school used to be a hospital.",
+    "[e][e][e][e][ú] The new boss doesn't seem to like us much.",
+    "[e][e][e][e][ë] The train company is hiding some sort of accident.",
+    "[e][e][e][e][án] Someone parked a car outside that house at three.",
+    "[e][e][e][e][en] Sorry, the concert got cancelled, I'm afraid.",
+    "[e][e][e][e][ín] I heard the patient picked up an infection.",
+    "[e][e][e][e][ón] Don't eat that garden mushroom, it's poisonous!",
+    "[e][e][e][e][un] This room's way too loud to get work done.",
+    "[e][e][e][e][ến] The mayor bought that land just before the vote."
+   ],
+   [
+    "[e][e][e][e][e][a] Mill Road bridge is shut right now.",
+    "[e][e][e][e][e][é] The bakery's moving just down the street.",
+    "[e][e][e][e][e][í] Our neighbours are off on holiday.",
+    "[e][e][e][e][e][o] Those monks built that old tower ages ago, apparently.",
+    "[e][e][e][e][e][u] Honestly, I wouldn't really want that house.",
+    "[e][e][e][e][e][ế] The museum's free once spring finally shows up.",
+    "[e][e][e][e][e][an] Apparently the lake's too warm for the fish.",
+    "[e][e][e][e][e][én] The minister's resigning later this week.",
+    "[e][e][e][e][e][in] That factory burns twice the power overnight.",
+    "[e][e][e][e][e][on] Apparently the river flooded back in 1954.",
+    "[e][e][e][e][e][ún] Honestly, the second design looks way nicer.",
+    "[e][e][e][e][e][ën] A ship went down near the island last night.",
+    "[e][e][e][e][e][á] Two guys snuck out of the bank the back way.",
+    "[e][e][e][e][e][e] I heard Anna's getting married in June.",
+    "[e][e][e][e][e][i] Sadly, the shop recently lost its licence.",
+    "[e][e][e][e][e][ó] I think that school used to be a hospital.",
+    "[e][e][e][e][e][ú] The new boss doesn't seem to like us much.",
+    "[e][e][e][e][e][ë] The train company's hiding some kind of accident.",
+    "[e][e][e][e][e][án] Someone parked outside that house at three o'clock.",
+    "[e][e][e][e][e][en] Sorry, the concert got cancelled, I'm afraid.",
+    "[e][e][e][e][e][ín] I heard the patient caught an infection.",
+    "[e][e][e][e][e][ón] Don't eat that garden mushroom, it's poisonous!",
+    "[e][e][e][e][e][un] This room's way too loud to get work done.",
+    "[e][e][e][e][e][ến] The mayor bought that land right before the vote."
+   ]
+  ],
+  [
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "o",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 0,
+    "unsure": 1
+   },
+   {
+    "how": "ë",
+    "machine": 0,
+    "unsure": 0
+   },
+   {
+    "how": "a",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "e",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "i",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "o",
+    "machine": 1,
+    "unsure": 1
+   },
+   {
+    "how": "u",
+    "machine": 1,
+    "unsure": 0
+   },
+   {
+    "how": "ë",
+    "machine": 1,
+    "unsure": 1
+   }
+  ]
+ ]
+]

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Kwatantre</title>
+<meta name="claude:search" content="Kwatantre, an invented language and ring-shaped script. Type an English sentence, choose how you know it, and see it turn into a circular glyph with a red centre that shows the source. Includes a mishearing demo, recordings, a guide to reading the rings, and a signing tool that makes and checks tamper-evident proofs with post-quantum signatures. Similar to a conlang translator or the circular writing in science fiction films.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* layout: one big ring on the left that answers the controls on the right; guide and recordings below */
+:root{--paper:#E6ECEC;--ink:#12303A;--soft:#4E6870;--line:#B9C8CA;--seal:#B3261E;--other:#1D6FA3;--field:#F4F8F7;--display:"Alegreya",Georgia,serif;--body:"Alegreya Sans","Gill Sans",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0E2129;--ink:#DDE8E6;--soft:#9DB3B7;--line:#2E4852;--seal:#F0705F;--other:#79BDE8;--field:#152D37;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0E2129;--ink:#DDE8E6;--soft:#9DB3B7;--line:#2E4852;--seal:#F0705F;--other:#79BDE8;--field:#152D37;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.5 var(--body)}
+main{max-width:1120px;margin:0 auto;padding:28px 20px 72px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-bottom:18px}
+h1{font:700 44px/1 var(--display);margin:0}header p{margin:0;font-size:21px;color:var(--soft)}
+h2{font:700 29px/1.15 var(--display);margin:0 0 14px;text-wrap:balance}
+.tool{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:36px;align-items:start}
+.stage svg{display:block;width:100%;height:auto}.stage{min-width:0}
+.say{font:500 31px/1.22 var(--display);margin:6px 0 2px;overflow-wrap:anywhere;text-align:center}.say b{color:var(--seal);font-weight:500}.say i{color:var(--other);font-style:normal}
+.gloss{color:var(--soft);text-align:center;margin:0;font-size:16px;overflow-wrap:anywhere}
+.ctl{display:grid;gap:18px;min-width:0}label.t,legend{font-weight:700;font-size:17px;padding:0;margin-bottom:6px;display:block}
+textarea{width:100%;font:500 23px/1.3 var(--display);color:var(--ink);background:var(--field);border:1.5px solid var(--line);border-radius:4px;padding:12px 14px;resize:vertical;min-height:84px}
+fieldset{border:0;margin:0;padding:0;min-width:0}.opts{display:flex;flex-wrap:wrap;gap:7px}
+button{font:500 16px/1.2 var(--body);color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:4px;padding:9px 13px;cursor:pointer}
+button:hover{border-color:var(--ink)}button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--other);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.step{display:flex;align-items:center;gap:10px}.step output{min-width:5.6em;text-align:center;font-variant-numeric:tabular-nums}
+.act{display:flex;flex-wrap:wrap;gap:8px;border-top:1.5px solid var(--line);padding-top:16px}
+#note{min-height:3em;margin:0;font-size:17px}#note strong{color:var(--seal)}
+section{margin-top:64px}.key{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:26px 30px}.key svg{width:132px;height:132px;display:block;margin-bottom:8px}.key h3{font:700 20px/1.2 var(--display);margin:0 0 3px}.key p{margin:0;font-size:17px;color:var(--soft)}
+.rec{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:0 34px}.rec li{display:grid;grid-template-columns:74px 1fr auto;gap:14px;align-items:center;border-top:1.5px solid var(--line);padding:11px 0}.rec svg{width:74px;height:74px}.rec strong{font:500 20px/1.25 var(--display);display:block;overflow-wrap:anywhere}.rec span{color:var(--soft);font-size:16px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:34px}.facts ul{margin:0;padding-left:1.1em}.facts li{margin-bottom:8px}
+@media(max-width:820px){.tool,.facts{grid-template-columns:1fr;gap:22px}.say{font-size:26px}.two{grid-template-columns:1fr}h1{font-size:38px}}
+.pf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:start}.pf h3{font:700 21px/1.2 var(--display);margin:0 0 8px}.pf p{margin:0 0 12px}.me{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;margin-bottom:14px}.me svg{width:104px;height:104px}.me strong{font:500 20px/1.3 var(--display);overflow-wrap:anywhere}
+select,input[type=text]{font:500 16px/1.2 var(--body);color:var(--ink);background:var(--field);border:1.5px solid var(--line);border-radius:4px;padding:9px 11px;max-width:100%}#proof{font:400 13px/1.35 ui-monospace,Menlo,monospace;min-height:92px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}.verdict{font:700 23px/1.25 var(--display);margin:14px 0 4px!important}.verdict.no{color:var(--seal)}.chain{list-style:none;margin:10px 0;padding:0}.chain li{border-left:4px solid var(--line);padding:2px 0 8px 14px;margin-bottom:10px}.chain li.no{border-color:var(--seal)}.chain b{font:500 20px/1.3 var(--display);display:block;overflow-wrap:anywhere}.chain span{display:block;color:var(--soft);font-size:16px}.chain span.bad{color:var(--seal);font-weight:700}
+details{margin-top:16px;border-top:1.5px solid var(--line);padding-top:12px}summary{cursor:pointer;font-weight:700}
+@media(max-width:820px){.pf{grid-template-columns:1fr}}
+[hidden]{display:none!important}
+</style></head><body><main>
+<header><h1>Kwatantre</h1><p>A language that asks how you know. The name is the question: kwá tán tre.</p></header>
+<div class="tool">
+ <div class="stage"><div id="ring"></div><p class="say" id="say" lang="art"></p><p class="gloss" id="gloss"></p></div>
+ <form class="ctl" id="f">
+  <div><label class="t" for="txt">Say something in English</label><textarea id="txt" maxlength="160" spellcheck="true">The bridge is closed.</textarea></div>
+  <div id="claim" class="ctl">
+   <fieldset><legend>How do you know?</legend><div class="opts" id="how"></div></fieldset>
+   <div class="two"><fieldset><legend>Who found out?</legend><div class="opts" id="who"></div></fieldset><fieldset><legend>How sure?</legend><div class="opts" id="sure"></div></fieldset></div>
+   <fieldset><legend>Passed on by word of mouth</legend><div class="step"><button type="button" id="less" aria-label="One retelling fewer">&minus;</button><output id="times">0 times</output><button type="button" id="more" aria-label="One retelling more">+</button></div></fieldset>
+  </div>
+  <div id="ask" hidden><fieldset><legend>The ring is open. By Kwatantre's rule, only the other person may close it.</legend><div class="opts"><button type="button" id="yes">Answer yes</button><button type="button" id="no">Answer no</button></div></fieldset></div>
+  <div class="act"><button type="button" id="slip">Mishear one sound</button><button type="button" id="copy">Copy the words</button><button type="button" id="save" hidden>Save the ring</button></div>
+  <p id="note" role="status"></p>
+ </form>
+</div>
+<section><h2>How to read a ring</h2><div class="key" id="key"></div></section>
+<section id="sign"><h2>Sign it, check it</h2>
+<div class="pf"><div>
+ <h3>Sign the sentence above</h3>
+ <div class="me"><div id="face"></div><div><span>Your practice key is called</span><br><strong id="myname" lang="art">not made yet</strong></div></div>
+ <div class="row"><label for="to">For</label><select id="to"></select><button type="button" id="dosign">Sign this sentence</button></div>
+ <p id="signnote" role="status"></p>
+ <p class="gloss" style="text-align:left">A practice key lives in this browser, so treat it as a toy. For a serious key, the Mac tool in the release keeps it inside the security chip and asks for an enrolled fingerprint each time. <button type="button" id="forchip">Copy a request for the Mac tool</button></p>
+ <details><summary>People you have met</summary><p style="margin-top:10px">Meet, compare the names of your keys out loud, then add theirs. Until then a key is a stranger, whatever it says about itself.</p>
+ <div class="row"><button type="button" id="mycard">Copy my key card</button></div>
+ <div class="row"><label for="card">Their card</label><input type="text" id="card"><label for="who2">Name</label><input type="text" id="who2" maxlength="40"><button type="button" id="addp">Add this person</button></div><p id="pnote" role="status"></p></details>
+</div><div>
+ <h3>Check a proof</h3>
+ <label class="t" for="proof">Paste a proof</label><textarea id="proof" spellcheck="false"></textarea>
+ <p class="verdict" id="verdict" role="status"></p><ol class="chain" id="chain"></ol>
+ <div class="row" id="pact" hidden><button type="button" id="cpproof">Copy the proof</button><button type="button" id="tamper">Change one word in it</button><button type="button" id="pass">Pass it on</button><button type="button" id="ayes">Answer yes</button><button type="button" id="ano">Answer no</button></div>
+ <p class="gloss" style="text-align:left">A proof shows which key signed these exact words. It cannot show who thought of them. No signature means unknown, and never means machine.</p>
+</div></div></section>
+<section><h2>Hear it</h2><ul class="rec" id="rec"></ul><p class="gloss" style="text-align:left;margin-top:14px">Synthetic voices. Sentences you type have no sound yet: we tried joining single syllables, and a speech recogniser got more than half of the sounds wrong.</p></section>
+<section><h2>What is tested, and what is not</h2><div class="facts"><div><ul>
+<li>8.02 bits per syllable on text it had never seen. Vietnamese, the densest of 17 languages in a 2019 study, has 8.02.</li>
+<li>The same text takes 21% fewer syllables than English.</li>
+<li>914 core words draw on up to 21 languages, so they are about equally familiar to speakers of each.</li>
+<li>Signatures use ML-DSA-65, a standard chosen to resist quantum computers. Our checker passed all 40 of its tests, 35 of them attacks or damage, and Apple's and OpenSSL's software agree with it. Nobody outside has audited it.</li>
+<li>A program read 400 of 400 sentences back from pictures of their rings, small and noisy ones included.</li>
+<li>We had an AI model gossip. After five retellings the full source of a claim could be recovered in 21 of 72 cases in casual English and 71 of 72 with Kwatantre's marks.</li></ul></div>
+<div><ul><li>Nobody speaks Kwatantre yet. How fast people could is a prediction.</li><li>The marks show what a speaker claims. A liar can use the wrong one, and a signature only proves which key said it. Nothing here proves that a human did.</li><li>AI retellers using English and told to keep the source did just as well: 72 of 72. The habit does the work. Kwatantre makes it cheap and builds it into the grammar.</li><li>A typical language lacks 8 of Kwatantre's 28 sound features, so it is not equally easy for everyone.</li><li>This page translates word by word and makes mistakes. The small line under the ring shows what it understood.</li></ul></div></div></section>
+<p class="gloss" id="by" style="text-align:left;margin-top:56px">Kwatantre, 2026. By Maximilian Oehlinger, with Claude (Anthropic) and ChatGPT (OpenAI), who did the design, code, measurements and writing. <a href="THIRD-PARTY-NOTICES.txt" style="color:inherit">Licences of bundled software</a></p>
+</main>
+<script src="ring.js"></script><script src="speak.js"></script><script src="app.js"></script><script src="proof.js"></script><script src="sign.js"></script></body></html>
